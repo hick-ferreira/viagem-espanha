@@ -158,7 +158,13 @@ select{width:100%;font:inherit;font-size:1.1rem;padding:12px;border:2px solid va
 <!-- ============ ROTEIRO ============ -->
 <section class="page" id="p-roteiro">
   <h2>Roteiro sugerido</h2>
-  <p class="muted">É uma sugestão flexível. Cada dia tem um <b>plano leve</b> (sem pressa, para todos acompanharem) e um <b>extra</b> se der vontade. Troque os dias à vontade, nada exige reserva além dos trens e dos ingressos de Barcelona. Os bate-voltas estão na aba Passeios.</p>
+  <p class="muted"><b>Nada aqui é fechado.</b> São ideias para trocar de dia, pular ou misturar. Cada dia tem uma <b>ideia principal</b> (sem pressa, para todos acompanharem) e <b>outras opções</b> se der vontade. Troque os dias à vontade, nada exige reserva além dos trens e dos ingressos de Barcelona. Os bate-voltas estão na aba Passeios.</p>
+  <div class="card">
+    <h3>🧭 Cidades vizinhas para encaixar em qualquer dia</h3>
+    <p class="muted">Ida e volta no mesmo dia, sem dormir fora. Preço médio de ida e volta por pessoa. Detalhes na aba Passeios e Transporte.</p>
+    <div id="vizinhas"></div>
+    <a class="btn alt" href="#transporte" style="margin-top:8px">Ver transportes e preços</a>
+  </div>
   <div id="roteiro-list"></div>
 </section>
 
@@ -297,8 +303,10 @@ select{width:100%;font:inherit;font-size:1.1rem;padding:12px;border:2px solid va
   </div>
 
   <div class="card">
-    <h3>🚌 Bate-voltas</h3>
-    <p>Trem ou ônibus ganha do carro quase sempre: estacionar nos centros históricos é difícil e caro, e Madri e Barcelona têm zonas de baixa emissão com restrição.</p>
+    <h3>🚌 Bate-voltas: melhor transporte e preço médio</h3>
+    <p class="muted">Ida e volta por pessoa, valores médios aproximados. O preço real muda por dia e horário e só aparece nos sites de venda.</p>
+    <div style="overflow-x:auto"><table id="bate-table"></table></div>
+    <p style="margin-top:10px">Trem ou ônibus ganha do carro quase sempre: estacionar nos centros históricos é difícil e caro, e Madri e Barcelona têm zonas de baixa emissão com restrição.</p>
     <p><b>Carro alugado só faz sentido</b> se quiserem combinar vários lugares pequenos no mesmo dia (ex.: Segóvia + Ávila) ou ir a Montserrat. Para o resto: trem.</p>
     <div class="grid2">
       <a class="btn alt" target="_blank" rel="noopener" href="https://www.omio.com.br/">Omio (trem, ônibus, voo)</a>
@@ -619,8 +627,8 @@ document.getElementById('roteiro-list').innerHTML=days.map(x=>`
   <div class="c">
     <div class="city ${x.cl}">${x.cn}</div>
     <h3>${x.t}</h3>
-    <p><span class="badge b-ok">Plano leve</span><br>${x.easy}</p>
-    ${x.extra?`<p style="margin:0"><span class="badge b-tag">Se der vontade</span><br>${x.extra}</p>`:''}
+    <p><span class="badge b-ok">Ideia</span><br>${x.easy}</p>
+    ${x.extra?`<p style="margin:0"><span class="badge b-tag">Outras opções</span><br>${x.extra}</p>`:''}
   </div>
 </div>`).join('');
 
@@ -691,8 +699,37 @@ const P=[
 ];
 const eMap={L:['Leve','b-ok'],M:['Moderado','b-mid'],P:['Puxado','b-hard']};
 const tMap={arq:'Arquitetura',corrida:'Corrida',bate:'Bate-volta',comida:'Comida'};
-let fCity='Todas',fType='Todos';
+
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+/* ---------- bate-voltas: melhor transporte e preço médio (ida e volta, por pessoa) ---------- */
+const TR={
+ 'Toledo':{b:'Trem Avant',t:'~35 min',v:'€ 20–30',o:'Ônibus Alsa: ~1h, € 10–14'},
+ 'Segóvia':{b:'Trem Avant',t:'~30 min',v:'€ 20–32',o:'Ônibus: ~1h15, € 14–18'},
+ 'El Escorial':{b:'Trem Cercanías C8',t:'~1h',v:'€ 7–9',o:'Ônibus: ~1h, € 8–10'},
+ 'Aranjuez':{b:'Trem Cercanías C3',t:'~45 min',v:'€ 8–10',o:''},
+ 'Alcalá de Henares':{b:'Trem Cercanías',t:'~40 min',v:'€ 6–8',o:''},
+ 'Cuenca':{b:'Trem AVE',t:'~55 min',v:'€ 30–60',o:'Ônibus: ~2h30, € 20–28'},
+ 'Ávila':{b:'Trem regional',t:'~1h30',v:'€ 15–25',o:'Ônibus: ~1h40, € 16–24'},
+ 'Saragoça (Zaragoza)':{b:'Trem Ouigo ou AVE',t:'~1h15 a 1h30',v:'€ 35–80',o:''},
+ 'Albufera':{b:'Ônibus urbano (EMT linha 24)',t:'~30 min',v:'€ 2–4',o:''},
+ 'Sagunto':{b:'Trem Cercanías C6',t:'~35 min',v:'€ 5–7',o:''},
+ 'Xàtiva':{b:'Trem Cercanías C2',t:'~45 min',v:'€ 8–12',o:''},
+ 'Girona':{b:'Trem Avant (rápido)',t:'~40 min',v:'€ 30–40',o:'Trem regional: ~1h20, € 18–24'},
+ 'Sitges':{b:'Trem Rodalies R2 Sud',t:'~35 min',v:'€ 8–11',o:''},
+ 'Figueres: Teatro-Museu Dalí':{b:'Trem Avant',t:'~55 min',v:'€ 40–60',o:'Trem regional: ~2h, € 25–32'},
+ 'Montserrat':{b:'Trem R5 + cremalheira (bilhete combinado)',t:'~1h15',v:'€ 25–40',o:''},
+ 'Colònia Güell (cripta de Gaudí)':{b:'Trem FGC',t:'~30 min',v:'€ 6–9',o:''},
+ 'Tarragona':{b:'Trem regional',t:'~1h',v:'€ 18–24',o:'Trem Avant: ~35 min, € 30–50'}
+};
+P.forEach(p=>{if(TR[p.n])p.tr=TR[p.n]});
+(function(){
+  const rows=P.filter(p=>p.tr);
+  const city=['Madri','Valência','Barcelona'];
+  document.getElementById('bate-table').innerHTML='<tr><th>Destino</th><th>Melhor</th><th>Tempo</th><th>Ida e volta</th></tr>'+
+    city.map(c=>`<tr><td colspan="4" style="background:#f3ece0;font-weight:800">Saindo de ${c}</td></tr>`+rows.filter(p=>p.c===c).map(p=>`<tr><td><b>${esc(p.n.replace(/ \(.*\)/,'').replace('Figueres: Teatro-Museu Dalí','Figueres (Dalí)'))}</b></td><td>${p.tr.b}${p.tr.o?'<br><small class="muted">Alternativa: '+p.tr.o+'</small>':''}</td><td>${p.tr.t}</td><td><b>${p.tr.v}</b></td></tr>`).join('')).join('');
+  document.getElementById('vizinhas').innerHTML=city.map(c=>`<p style="margin:0 0 8px"><b>Saindo de ${c}:</b><br>`+rows.filter(p=>p.c===c).map(p=>`${esc(p.n.replace(/ \(.*\)/,'').replace('Figueres: Teatro-Museu Dalí','Figueres (Dalí)').replace('Saragoça (Zaragoza)','Saragoça'))} <span class="muted">(${p.tr.t}, ${p.tr.v})</span>`).join(' · ')+'</p>').join('');
+})();
+let fCity='Todas',fType='Todos';
 function loadMine(){try{const a=JSON.parse(store.get('myplaces','[]'));return Array.isArray(a)?a:[]}catch(e){return []}}
 let mine=loadMine();
 const saveMine=()=>store.set('myplaces',JSON.stringify(mine));
@@ -720,6 +757,7 @@ function render(){
     <h3>${esc(p.n)}</h3>
     <div>${p.mine?'<span class="badge b-tag">⭐ Meu lugar</span>':`<span class="badge ${eMap[p.e][1]}">${eMap[p.e][0]}</span>`}${p.mine?'':p.t.map(t=>`<span class="badge b-tag">${tMap[t]}</span>`).join('')}</div>
     ${p.d?`<p style="margin:6px 0 0">${esc(p.d)}</p>`:''}
+    ${p.tr?`<p style="margin:6px 0 0">🚆 <b>Melhor:</b> ${p.tr.b}, ${p.tr.t}. Ida e volta ~<b>${p.tr.v}</b> por pessoa.${p.tr.o?'<br><span class="muted">Alternativa: '+p.tr.o+'</span>':''}</p>`:''}
     <div class="row">
       <a class="btn" target="_blank" rel="noopener" href="${esc(urlOf(p))}">📍 Mapa</a>
       <a class="btn green" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(shareText(p))}">💬 WhatsApp</a>

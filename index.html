@@ -454,6 +454,18 @@ select{width:100%;font:inherit;font-size:1.1rem;padding:12px;border:2px solid va
 <!-- ============ CLIMA E € ============ -->
 <section class="page" id="p-clima">
   <h2>Clima</h2>
+  <div class="card" style="background:#e8f1fb;border-color:#9fc3e8">
+    <h3>🥶 Atenção ao frio na chegada em Madri</h3>
+    <p id="cold-dyn" class="muted" style="margin:0 0 8px">Carregando…</p>
+    <ul>
+      <li>Chegando de São Paulo no verão, o choque de temperatura é grande. <b>Vá com o casaco mais pesado já vestido</b> (ele não pesa na mala de cabine).</li>
+      <li>Leve na <b>mão</b>: gorro, cachecol e luvas. A rua de manhã e à noite fica abaixo de zero em alguns dias.</li>
+      <li>Vista em <b>camadas</b>: roupa térmica por baixo, blusa de lã e casaco por cima.</li>
+      <li>Para a corrida: luvas finas, orelheira ou gorro e legging térmica. Cuidado com gelo no chão de manhã cedo.</li>
+      <li>No dia 1º, passeie nas horas mais quentes (11h às 16h) e deixe a noite para ficar em casa.</li>
+    </ul>
+  </div>
+
   <div class="card">
     <h3>Previsão automática (próximos 16 dias)</h3>
     <p class="muted" id="wx-status">Carregando a previsão…</p>
@@ -804,10 +816,16 @@ render();
       const dt=new Date(d+'T12:00:00'),trip=d>='2026-12-31'&&d<='2027-01-20';
       return `<tr${trip?' style="background:#fdf0ea"':''}><td><b>${String(dt.getDate()).padStart(2,'0')}/${String(dt.getMonth()+1).padStart(2,'0')}</b> ${wd[dt.getDay()]}${trip?' ✈️':''}</td>`+res.map(r=>{const q=r.daily;return `<td>${ico(q.weather_code[i])} ${Math.round(q.temperature_2m_min[i])}/${Math.round(q.temperature_2m_max[i])}°<br><small>${q.precipitation_probability_max[i]==null?'':'💧'+q.precipitation_probability_max[i]+'%'}</small></td>`}).join('')+'</tr>';
     }).join('');
+    const cold=document.getElementById('cold-dyn');
+    if(cold){
+      const m=res[0].daily,days=dates.map((d,i)=>({d,min:m.temperature_2m_min[i]})).filter(x=>x.d>='2026-12-31'&&x.min<=2);
+      const fm=d=>d.split('-').reverse().slice(0,2).join('/');
+      cold.innerHTML=days.length?'Previsão agora: <b>Madri chega a '+Math.round(Math.min(...days.map(x=>x.min)))+' °C</b> de mínima em '+days.map(x=>fm(x.d)).join(', ')+'. Pode mudar, a tabela abaixo atualiza sozinha.':'Pela previsão de agora, nenhum dos dias já cobertos chega perto de zero em Madri. A tabela abaixo atualiza sozinha.';
+    }
     const last=dates[dates.length-1],first=dates.find(d=>d>='2026-12-31');
     const lf=last.split('-').reverse().slice(0,2).join('/');
     st.textContent=first?`Previsão já alcança dias da viagem. Vai até ${lf}. Consultada agora.`:`Ainda sem previsão para os dias da viagem (vai até ${lf}). Consultada agora.`;
-  }).catch(()=>{st.textContent='Não consegui carregar a previsão agora. Tente de novo em alguns minutos ou use os links da AEMET abaixo.'});
+  }).catch(()=>{const c=document.getElementById('cold-dyn');if(c)c.textContent='Em Madri, janeiro costuma ter mínima perto de 0 °C.';st.textContent='Não consegui carregar a previsão agora. Tente de novo em alguns minutos ou use os links da AEMET abaixo.'});
 })();
 
 /* ---------- câmbio ---------- */

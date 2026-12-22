@@ -229,7 +229,7 @@ select{width:100%;font:inherit;font-size:1.1rem;padding:12px;border:2px solid va
   </div>
 
   <div class="card">
-    <h3>🏠 Chegada em Valência (trem, 10/01) → casa do Lipegon</h3>
+    <h3>🏠 Chegada em Valência (trem, 9/01) → casa do Lipegon</h3>
     <p>Rua: <b>Gran Via Fernando el Católico</b> (número e porta no campo de endereços, em Início). Da estação (Joaquín Sorolla ou Valencia Nord), táxi ou app é o mais fácil com malas. Confirme o trajeto no mapa.</p>
   </div>
 
@@ -249,7 +249,7 @@ select{width:100%;font:inherit;font-size:1.1rem;padding:12px;border:2px solid va
   </div>
 
   <div class="card">
-    <h3>🚄 Madri → Valência (~10 jan)</h3>
+    <h3>🚄 Madri → Valência (~9 jan)</h3>
     <div class="verdict"><b>Melhor:</b> trem de alta velocidade comprado antes. Leva 1h40 a 2h, de centro a centro.</div>
     <table>
       <tr><th>Opção</th><th>Valor típico</th><th>Tempo</th></tr>
@@ -591,25 +591,25 @@ document.querySelectorAll('a[data-map]').forEach(a=>{
 
 /* ---------- roteiro ---------- */
 const days=[
- {d:'31',m:'dez',city:'fly',cl:'c-fly',cn:'Voo',t:'Embarque em São Paulo',easy:'Chegar ao aeroporto 3h antes. Roupa confortável e casaco na mala de mão.',extra:'Baixar mapas offline de Madri, Valência e Barcelona no celular.'},
- {d:'1',m:'jan',city:'mad',cl:'c-mad',cn:'Madri',t:'Chegada e descanso',easy:'Chegar, almoçar leve, dormir cedo. Feriado: quase tudo fechado.',extra:'Passeio curto de 30 min pelo bairro para ajustar o horário do corpo.'},
- {d:'2',m:'jan',city:'mad',cl:'c-mad',cn:'Madri',t:'Centro histórico, devagar',easy:'Puerta del Sol, Plaza Mayor, Mercado de San Miguel, chocolate com churros.',extra:'Palácio Real e Catedral da Almudena por fora.'},
- {d:'3',m:'jan',city:'mad',cl:'c-mad',cn:'Madri',t:'Retiro e arte',easy:'Parque do Retiro e Palácio de Cristal. Corrida de manhã no Retiro.',extra:'Museu do Prado ou Reina Sofía (Guernica + prédio de Jean Nouvel).'},
- {d:'4',m:'jan',city:'mad',cl:'c-mad',cn:'Madri',t:'Arquitetura moderna de Madri',easy:'Estação de Atocha (jardim tropical), CaixaForum (jardim vertical).',extra:'Torres Blancas, Gimnasio Maravillas, Torres KIO. Dia para os fãs de arquitetura.'},
- {d:'5',m:'jan',city:'mad',cl:'c-mad',cn:'Madri',t:'Dia calmo + Cabalgata de Reyes',easy:'Descansar de dia. À noite, ver o desfile dos Reis Magos (chegar cedo, fica lotado).',extra:'Madrid Río à tarde.'},
+ {d:'31',m:'dez',city:'fly',cl:'c-fly',cn:'Voo',t:'Embarque em São Paulo',easy:'Chegar ao aeroporto 3h antes. Roupa confortável e casaco na mala de cabine.',extra:'Baixar mapas offline de Madri, Valência e Barcelona no celular.'},
+ {d:'1',m:'jan',city:'mad',cl:'c-mad',cn:'Madri',t:'Chegada e já passear pelo centro',easy:'Largar as malas e sair para caminhar 3 a 4 horas: Puerta del Sol, Plaza Mayor, Mercado de San Miguel, chocolate com churros. Jantar em casa e dormir cedo. Ficar na rua ajuda a vencer o jet lag. Feriado: confira o que abre.',extra:'Palácio Real e Catedral da Almudena (por fora, se estiver fechado).'},
+ {d:'2',m:'jan',city:'mad',cl:'c-mad',cn:'Madri',t:'Retiro e museus',easy:'Corrida de manhã no Retiro (ajuda no jet lag). Palácio de Cristal. Depois Museu do Prado ou Reina Sofía.',extra:'Sem museu, dá para ver Estação de Atocha e CaixaForum no mesmo dia, tudo perto (Barrio de las Letras).'},
+ {d:'3',m:'jan',city:'mad',cl:'c-mad',cn:'Madri',t:'Arquitetura moderna (metrô)',easy:'Torres Blancas, Gimnasio Maravillas e Torres KIO. Exige metrô de um lado a outro, com paradas para comer. Dia inteiro.',extra:'Estação de Atocha e CaixaForum, se não deu no dia anterior.'},
+ {d:'4',m:'jan',city:'mad',cl:'c-mad',cn:'Madri',t:'Bate-volta: Segóvia ou Toledo',easy:'Trem de ~30 a 35 min, descansa na ida e na volta. Jantar em casa. Segóvia: aqueduto romano e Alcázar. Toledo: cidade medieval, com ladeiras.',extra:'Almoçar cordeiro assado em Segóvia.'},
+ {d:'5',m:'jan',city:'mad',cl:'c-mad',cn:'Madri',t:'Dia calmo + Cabalgata de Reyes',easy:'Descansar de dia. À noite, o desfile dos Reis Magos (chegar cedo, fica lotado).',extra:'Madrid Río à tarde.'},
  {d:'6',m:'jan',city:'mad',cl:'c-mad',cn:'Madri',t:'Día de Reyes',easy:'Roscón de reyes no café da manhã. Passeio sem pressa. Muita coisa fechada.',extra:'Parques e passeios ao ar livre.'},
- {d:'7',m:'jan',city:'mad',cl:'c-mad',cn:'Madri',t:'Bate-volta: Toledo',easy:'Trem rápido, ~35 min. Cidade antiga cheia de ladeira: ir de ônibus turístico ou táxi dentro.',extra:'Mirante do Vale + catedral.'},
- {d:'8',m:'jan',city:'mad',cl:'c-mad',cn:'Madri',t:'Bate-volta: Segóvia',easy:'Trem ~30 min. Aqueduto romano e Alcázar. Cordeiro assado no almoço.',extra:'Ávila (muralhas) no mesmo dia só com carro.'},
- {d:'9',m:'jan',city:'mad',cl:'c-mad',cn:'Madri',t:'Liquidações e últimas compras',easy:'Rebajas na Gran Vía e Calle Serrano. Jantar tranquilo e arrumar as malas.',extra:'El Escorial (mosteiro de Juan de Herrera).'},
- {d:'10',m:'jan',city:'val',cl:'c-val',cn:'Madri → Valência',t:'Trem para Valência',easy:'Trem da manhã (~2h). Chegar e descansar.',extra:'Passeio de fim de tarde na Praça da Virgem.'},
- {d:'11',m:'jan',city:'val',cl:'c-val',cn:'Valência',t:'Cidade das Artes e Ciências',easy:'Obra de Calatrava e Félix Candela. Plano e fácil de caminhar.',extra:'Corrida de manhã no Jardín del Turia (9 km de parque).'},
- {d:'12',m:'jan',city:'val',cl:'c-val',cn:'Valência',t:'Centro histórico',easy:'Mercado Central, Lonja de la Seda (UNESCO), Estação do Norte, catedral.',extra:'Veles e Vents (David Chipperfield) no porto.'},
- {d:'13',m:'jan',city:'val',cl:'c-val',cn:'Valência',t:'Albufera ou praia',easy:'Paella de verdade na Albufera. Passeio de barco ao pôr do sol.',extra:'Sagunto (castelo) ou Xàtiva.'},
- {d:'14',m:'jan',city:'bcn',cl:'c-bcn',cn:'Valência → Barcelona',t:'Trem para Barcelona',easy:'Trem da manhã (~3h30). Check-in no Hostal Bedmates (Carrer de Vila i Vilà, 79) e descanso.',extra:'Passeio pelo Bairro Gótico à noite.'},
+ {d:'7',m:'jan',city:'mad',cl:'c-mad',cn:'Madri',t:'Segundo bate-volta',easy:'O que ficou de fora: Segóvia ou Toledo. Trem, passeio, volta e jantar em casa.',extra:'Alternativas: Aranjuez, Alcalá de Henares ou El Escorial.'},
+ {d:'8',m:'jan',city:'mad',cl:'c-mad',cn:'Madri',t:'Dia livre e reserva',easy:'Dia sem plano fixo para o que sobrou (ou chuva). Rebajas: entre em 1 ou 2 lojas no caminho. Liquidação é muito cheia, não vale dedicar um dia só a isso. Arrumar as malas.',extra:'Matadero Madrid ou Cuenca/Zaragoza se quiser um passeio maior.'},
+ {d:'9',m:'jan',city:'val',cl:'c-val',cn:'Madri → Valência',t:'Trem para Valência',easy:'Trem da manhã (~2h). Chegar e descansar.',extra:'Passeio de fim de tarde na Praça da Virgem.'},
+ {d:'10',m:'jan',city:'val',cl:'c-val',cn:'Valência',t:'Cidade das Artes e Ciências',easy:'Obra de Calatrava e Félix Candela. Plano e fácil de caminhar.',extra:'Corrida de manhã no Jardín del Turia (9 km de parque).'},
+ {d:'11',m:'jan',city:'val',cl:'c-val',cn:'Valência',t:'Centro histórico',easy:'Mercado Central, Lonja de la Seda (UNESCO), Estação do Norte, catedral.',extra:'Veles e Vents (David Chipperfield) no porto.'},
+ {d:'12',m:'jan',city:'val',cl:'c-val',cn:'Valência',t:'Albufera ou praia',easy:'Paella de verdade na Albufera. Passeio de barco ao pôr do sol.',extra:'Sagunto (castelo) ou Xàtiva.'},
+ {d:'13',m:'jan',city:'val',cl:'c-val',cn:'Valência',t:'Dia livre',easy:'Dia extra para repetir o que mais gostaram ou descansar.',extra:'Sagunto, Xàtiva ou praia da Malvarrosa.'},
+ {d:'14',m:'jan',city:'bcn',cl:'c-bcn',cn:'Valência → Barcelona',t:'Trem para Barcelona',easy:'Trem da manhã (~3h30). Check-in no Hostal Bedmates (Carrer de Vila i Vilà, 79) e descanso.',extra:'Opcional: parar em Tarragona no caminho (ruínas romanas, deixar as malas no guarda-volumes da estação) e seguir para Barcelona à tarde.'},
  {d:'15',m:'jan',city:'bcn',cl:'c-bcn',cn:'Barcelona',t:'Gaudí 1: Sagrada Família',easy:'Ingresso com horário marcado. Depois Hospital de Sant Pau (modernismo).',extra:'Casa Milà (La Pedrera).'},
  {d:'16',m:'jan',city:'bcn',cl:'c-bcn',cn:'Barcelona',t:'Gaudí 2: Casas',easy:'Casa Batlló e Passeig de Gràcia.',extra:'Casa Vicens e Palau Güell.'},
  {d:'17',m:'jan',city:'bcn',cl:'c-bcn',cn:'Barcelona',t:'Park Güell e Montjuïc',easy:'Park Güell (ingresso marcado, tem subida). Pavilhão Mies van der Rohe, a poucos minutos do hostal, em Montjuïc.',extra:'Corrida na Carretera de les Aigües, vista incrível.'},
- {d:'18',m:'jan',city:'bcn',cl:'c-bcn',cn:'Barcelona',t:'Bate-volta: Girona ou Sitges',easy:'Sitges: praia e vilarejo, trem 35 min. Girona: trem rápido 40 min, cidade medieval.',extra:'Figueres (Museu Dalí) ou Montserrat.'},
+ {d:'18',m:'jan',city:'bcn',cl:'c-bcn',cn:'Barcelona',t:'Bate-volta: Girona ou Sitges',easy:'Sitges: praia e vilarejo, trem 35 min. Girona: trem rápido 40 min, cidade medieval.',extra:'Figueres (Museu Dalí) ou Montserrat. Se quiser esticar: dormir 1 noite em Girona (avise o hostal antes).'},
  {d:'19',m:'jan',city:'bcn',cl:'c-bcn',cn:'Barcelona',t:'Arquitetura contemporânea e compras',easy:'Torre Glòries (Nouvel), MACBA, Mercat de Santa Caterina. Arrumar as malas.',extra:'Corrida na Barceloneta e Parc de la Ciutadella.'},
  {d:'20',m:'jan',city:'fly',cl:'c-fly',cn:'Volta',t:'Voo Barcelona → São Paulo',easy:'Sair para o aeroporto com folga. Chegar 3h antes.',extra:''}
 ];

@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Viagem Espanha 2027 — Madri, Valência e Barcelona</title>
+<meta name="claude:search" content="Guia de viagem em português para uma viagem de 20 dias pela Espanha (Madri, Valência, Barcelona) com roteiro flexível, passeios de arquitetura, bate-voltas, corrida, comparação de transportes, clima e conversor de euro. Feito para ler no celular com letras grandes. Funciona como um agente de viagem pessoal.">
+<style>
+:root{
+  --bg:#faf6ef; --card:#fff; --ink:#1d1b19; --muted:#5d574f; --line:#e6dfd2;
+  --accent:#b3361b; --accent-ink:#fff; --blue:#1f5f8b;
+  --ok:#17653a; --okbg:#dff3e6; --mid:#7a4a00; --midbg:#fdeccc; --hard:#8f1d1d; --hardbg:#fbdcdc;
+  --fs:18px;
+}
+*{box-sizing:border-box}
+html{font-size:var(--fs);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5;
+  padding:0 0 calc(84px + env(safe-area-inset-bottom));}
+header{background:var(--accent);color:var(--accent-ink);padding:calc(14px + env(safe-area-inset-top)) 16px 14px;display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:5}
+header h1{font-size:1.1rem;margin:0;flex:1;line-height:1.2}
+header button{background:rgba(255,255,255,.2);color:#fff;border:2px solid rgba(255,255,255,.7);border-radius:10px;font-size:1rem;font-weight:700;padding:6px 12px;min-height:44px}
+main{max-width:720px;margin:0 auto;padding:14px 14px 0}
+section.page{display:none}
+section.page.on{display:block}
+h2{font-size:1.4rem;margin:8px 0 10px}
+h3{font-size:1.15rem;margin:0 0 6px}
+p{margin:0 0 10px}
+.muted{color:var(--muted);font-size:.9rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin:0 0 12px}
+.hero{background:linear-gradient(135deg,#b3361b,#d9822b);color:#fff;border:0}
+.hero .big{font-size:2.6rem;font-weight:800;line-height:1}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.btn{display:flex;align-items:center;justify-content:center;gap:6px;background:var(--blue);color:#fff;text-decoration:none;border-radius:12px;padding:12px 14px;font-weight:700;min-height:48px;text-align:center;border:0;font-size:1rem;width:100%}
+.btn.alt{background:#fff;color:var(--blue);border:2px solid var(--blue)}
+.btn.red{background:var(--accent)}
+.badge{display:inline-block;border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:700;margin:0 6px 4px 0}
+.b-ok{background:var(--okbg);color:var(--ok)}.b-mid{background:var(--midbg);color:var(--mid)}.b-hard{background:var(--hardbg);color:var(--hard)}
+.b-tag{background:#e8eef5;color:#173c5a}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px;scroll-snap-type:x proximity}
+.chip{flex:0 0 auto;border:2px solid var(--line);background:#fff;border-radius:999px;padding:8px 14px;font-size:.95rem;font-weight:600;min-height:44px;color:var(--ink)}
+.chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+nav{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);display:flex;z-index:10;padding-bottom:env(safe-area-inset-bottom)}
+nav a{flex:1;text-align:center;text-decoration:none;color:var(--muted);padding:8px 1px 8px;font-size:.66rem;font-weight:700;min-height:62px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+nav a span{font-size:1.5rem;line-height:1}
+nav a.on{color:var(--accent);background:#fdf0ea}
+.day{display:flex;gap:12px}
+.day .d{flex:0 0 58px;text-align:center;background:#f3ece0;border-radius:12px;padding:6px 2px;height:fit-content}
+.day .d b{display:block;font-size:1.4rem;line-height:1.1}
+.day .d small{font-size:.75rem;color:var(--muted);font-weight:700;text-transform:uppercase}
+.day .c{flex:1;min-width:0}
+.city{font-size:.8rem;font-weight:800;text-transform:uppercase;letter-spacing:.04em}
+.c-mad{color:#b3361b}.c-val{color:#c26a00}.c-bcn{color:#1f5f8b}.c-fly{color:#555}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.8rem;color:var(--muted);text-transform:uppercase}
+label{display:block;font-weight:700;margin:8px 0 4px}
+input,textarea{width:100%;font:inherit;font-size:1.2rem;padding:12px;border:2px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+textarea{font-size:1rem;min-height:80px}
+.warn{background:#fff3cd;border:1px solid #e8c766;border-radius:12px;padding:10px 12px;font-size:.92rem;margin:0 0 12px}
+.verdict{background:var(--okbg);border:1px solid #9fd5b3;border-radius:12px;padding:10px 12px;margin:8px 0}
+details{border-top:1px solid var(--line);padding:8px 0}
+summary{font-weight:700;min-height:44px;display:flex;align-items:center;cursor:pointer}
+ul{padding-left:20px;margin:6px 0}
+li{margin:4px 0}
+.check{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line)}
+.check input{width:28px;height:28px;flex:0 0 28px;margin-top:2px}
+.check span{flex:1}
+a{color:var(--blue)}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.row .btn,.row button.btn{flex:1 1 30%;font-size:.9rem;padding:10px 8px}
+.btn.green{background:#1a7f4b}
+.btn.grey{background:#fff;color:#444;border:2px solid #bbb}
+select{width:100%;font:inherit;font-size:1.1rem;padding:12px;border:2px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+.done h3{text-decoration:line-through;opacity:.65}
+.copybox{width:100%;margin-top:8px;font-size:.9rem}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🇪🇸 Viagem Espanha<br><small style="font-weight:500;opacity:.9">31 dez 2026 → 20 jan 2027</small></h1>
+  <button id="fsbtn" aria-label="Mudar tamanho da letra">A+</button>
+</header>
+
+<main>
+
+<!-- ============ INÍCIO ============ -->
+<section class="page" id="p-inicio">
+  <div class="card hero">
+    <div id="cd-label" style="font-weight:700">Faltam</div>
+    <div class="big" id="cd-num">—</div>
+    <div id="cd-sub" style="margin-top:6px">dias para o embarque (31/12, saída de São Paulo)</div>
+  </div>
+
+  <div class="card">
+    <h3>Resumo da viagem</h3>
+    <p><b>Quem vai:</b> 3 pessoas.</p>
+    <p><b>Voo de ida:</b> São Paulo (GRU) → Madri. Sai 31/12, chega 01/01.<br>
+       <b>Voo de volta:</b> Barcelona → São Paulo, em 20/01.</p>
+    <p><b>Onde dormir:</b></p>
+    <ul>
+      <li>🏠 Madri — casa da Priscila</li>
+      <li>🏠 Valência — casa do Lipegon<br>Região da Gran Via Fernando el Católico<br><span class="muted">Número e porta: veja em "Meus endereços e códigos"</span></li>
+      <li>🏨 Barcelona — <b>Hostal &amp; Apartamentos Bedmates</b><br>Carrer de Vila i Vilà, 79 (Poble-sec, ao pé de Montjuïc)<br>Tel. +34 661 406 911<br><a href="https://www.google.com/maps/search/?api=1&query=Hostal+Apartamentos+Bedmates+Carrer+de+Vila+i+Vil%C3%A0+79+Barcelona" target="_blank" rel="noopener">Abrir no mapa</a></li>
+    </ul>
+    <p class="muted">Diferença de horário: a Espanha está <b>4 horas à frente</b> do Brasil em janeiro (se são 12h em São Paulo, são 16h lá).</p>
+  </div>
+
+  <div class="card">
+    <h3>O que fazer primeiro (esta semana)</h3>
+    <label class="check"><input type="checkbox" data-k="c1"><span><b>Barcelona:</b> guardar o código da reserva do Bedmates e confirmar o horário de check-in (chegada em 14/01).</span></label>
+    <label class="check"><input type="checkbox" data-k="c2"><span><b>Trens:</b> comprar Madri→Valência e Valência→Barcelona (quanto antes, mais barato). Veja a aba Transporte.</span></label>
+    <label class="check"><input type="checkbox" data-k="c3"><span><b>Ingressos de Barcelona:</b> Sagrada Família, Casa Batlló, Park Güell e Casa Milà esgotam. Comprar com antecedência.</span></label>
+    <label class="check"><input type="checkbox" data-k="c4"><span><b>ETIAS / entrada na Europa:</b> confira no site oficial se já é exigido para brasileiros na data da viagem. <a href="https://travel-europe.europa.eu/etias_en" target="_blank" rel="noopener">Site oficial</a></span></label>
+    <label class="check"><input type="checkbox" data-k="c5"><span><b>Passaportes:</b> validade mínima de 3 meses depois da saída da Europa (20/01) — confira os 3.</span></label>
+    <label class="check"><input type="checkbox" data-k="c6"><span><b>Seguro viagem:</b> contratar para os 3 (cobre saúde e remédios).</span></label>
+    <label class="check"><input type="checkbox" data-k="c7"><span><b>Celular:</b> chip/eSIM com dados para a Espanha e avisar o banco.</span></label>
+    <label class="check"><input type="checkbox" data-k="c8"><span><b>Cartão Wise:</b> ativar e colocar saldo em euros (veja aba Clima e €).</span></label>
+    <label class="check"><input type="checkbox" data-k="c9"><span><b>Remédios:</b> levar os de uso contínuo, com receita, na bagagem de mão.</span></label>
+    <label class="check"><input type="checkbox" data-k="c10"><span><b>Adaptador de tomada</b> (Espanha usa tipo C/F, 230 V) e carregador portátil.</span></label>
+    <label class="check"><input type="checkbox" data-k="c11"><span><b>Roupa de frio</b> para Madri (perto de 0 °C de manhã). Veja aba Clima.</span></label>
+  </div>
+
+  <div class="card">
+    <h3>Datas especiais que mudam os planos</h3>
+    <ul>
+      <li><b>1 de janeiro (sexta-feira):</b> feriado. Muita coisa fechada, museus e lojas. Dia ideal para descansar do voo.</li>
+      <li><b>5 de janeiro à noite:</b> <b>Cabalgata de Reyes</b> — desfile dos Reis Magos, lindo e cheio. Madri, Valência e Barcelona têm.</li>
+      <li><b>6 de janeiro:</b> <b>Día de Reyes</b>, feriado. Comer o <i>roscón de reyes</i>. Comércio e vários museus fechados ou com horário reduzido.</li>
+      <li><b>A partir de ~7 de janeiro:</b> <i>rebajas</i> (liquidação de inverno) nas lojas.</li>
+    </ul>
+    <p class="muted">Horário de feriado muda todo ano. Confira o site de cada lugar antes de ir.</p>
+  </div>
+
+  <div class="card">
+    <h3>Meus endereços e códigos</h3>
+    <p class="muted">Escreva aqui e fica salvo neste celular.</p>
+    <label for="n-cunhada">Casa da Priscila (Madri)</label>
+    <textarea id="n-cunhada" data-note placeholder="Endereço, telefone, como entrar…"></textarea>
+    <a class="btn alt" data-map="n-cunhada" target="_blank" rel="noopener" href="#inicio" style="margin-top:8px">📍 Abrir no mapa</a>
+    <label for="n-valencia">Casa do Lipegon (Valência)</label>
+    <textarea id="n-valencia" data-note placeholder="Endereço, telefone…"></textarea>
+    <a class="btn alt" data-map="n-valencia" target="_blank" rel="noopener" href="#inicio" style="margin-top:8px">📍 Abrir no mapa</a>
+    <label for="n-bcn">Hospedagem em Barcelona</label>
+    <textarea id="n-bcn" data-note placeholder="Nome, endereço, código da reserva…"></textarea>
+    <a class="btn alt" data-map="n-bcn" target="_blank" rel="noopener" href="#inicio" style="margin-top:8px">📍 Abrir no mapa</a>
+    <label for="n-voo">Voos (códigos de reserva, horários)</label>
+    <textarea id="n-voo" data-note placeholder="Ida 31/12 GRU→MAD… Volta 20/01 BCN→GRU…"></textarea>
+  </div>
+
+  <div class="card" style="background:#fff0f0;border-color:#f0b9b9">
+    <h3>🚨 Emergência</h3>
+    <p><b>112</b> — número único de emergência em toda a Espanha (polícia, ambulância, bombeiros). Grátis.</p>
+    <p class="muted">Guarde também: telefone do seguro viagem e o do consulado do Brasil em Madri e Barcelona.</p>
+  </div>
+</section>
+
+<!-- ============ ROTEIRO ============ -->
+<section class="page" id="p-roteiro">
+  <h2>Roteiro sugerido</h2>
+  <p class="muted">É uma sugestão flexível. Cada dia tem um <b>plano leve</b> (sem pressa, para todos acompanharem) e um <b>extra</b> se der vontade. Troque os dias à vontade, nada exige reserva além dos trens e dos ingressos de Barcelona. Os bate-voltas estão na aba Passeios.</p>
+  <div id="roteiro-list"></div>
+</section>
+
+<!-- ============ PASSEIOS ============ -->
+<section class="page" id="p-passeios">
+  <h2>Passeios e ideias</h2>
+  <p class="muted">Todos podem ser feitos <b>sem dormir fora</b> (voltando no mesmo dia). Toque num cartão para abrir no mapa.</p>
+  <details class="card" id="addbox">
+    <summary>➕ Adicionar um lugar meu</summary>
+    <p class="muted">Fica salvo só neste celular/navegador. Se trocar de aparelho ou limpar o navegador, some.</p>
+    <label for="np-name">Nome do lugar</label>
+    <input id="np-name" type="text" style="font-size:1.1rem" placeholder="Ex.: Restaurante que alguém indicou">
+    <label for="np-city">Cidade</label>
+    <select id="np-city"><option>Madri</option><option>Valência</option><option>Barcelona</option><option>Outra</option></select>
+    <label for="np-link">Link do Google Maps ou endereço (opcional)</label>
+    <input id="np-link" type="text" style="font-size:1.1rem" placeholder="Cole o link ou escreva o endereço">
+    <label for="np-note">Anotação (opcional)</label>
+    <textarea id="np-note" placeholder="Horário, quem indicou, o que pedir…"></textarea>
+    <button class="btn red" id="np-save" style="margin-top:10px">Salvar lugar</button>
+    <p class="muted" id="np-msg" style="margin-top:8px"></p>
+  </details>
+
+  <details class="card">
+    <summary>📲 Compartilhar onde eu estou agora</summary>
+    <p>O navegador não deixa esta página ler o GPS, mas o celular faz isso em 3 toques:</p>
+    <ol>
+      <li>Abra o <b>WhatsApp</b> na conversa da pessoa.</li>
+      <li>Toque no <b>+</b> (ou no clipe 📎) e depois em <b>Localização</b>.</li>
+      <li>Escolha <b>Localização em tempo real</b> (por 15 min, 1 h ou 8 h) ou <b>Enviar localização atual</b>.</li>
+    </ol>
+    <p>Tem Google Maps? Toque no <b>ponto azul</b> → <b>Compartilhar localização</b>.</p>
+    <div class="row">
+      <a class="btn green" target="_blank" rel="noopener" href="https://wa.me/">Abrir WhatsApp</a>
+      <a class="btn alt" target="_blank" rel="noopener" href="https://www.google.com/maps">Abrir Google Maps</a>
+    </div>
+  </details>
+
+  <div class="chips" id="f-city"></div>
+  <div class="chips" id="f-type"></div>
+  <div id="passeios-list"></div>
+</section>
+
+<!-- ============ TRANSPORTE ============ -->
+<section class="page" id="p-transporte">
+  <h2>Transporte: o que vale mais a pena</h2>
+  <div class="warn"><b>Importante:</b> os valores abaixo são <b>faixas típicas</b>, não preço fechado. Preço de trem muda por dia e horário e só aparece no site de venda. Use os botões para ver o preço real nas suas datas.</div>
+
+  <div class="card">
+    <h3>🛬 1 jan — Aeroporto de Madri (Barajas) → casa da Priscila</h3>
+    <div class="verdict"><b>Melhor:</b> carro de aplicativo (Uber, Cabify, Bolt) ou táxi. Com 3 pessoas e malas, sai quase igual ao metrô e é muito mais fácil.</div>
+    <table>
+      <tr><th>Opção</th><th>Valor</th><th>Tempo</th></tr>
+      <tr><td>Táxi (tarifa fixa até a M-30)</td><td>€ 33</td><td>25–40 min</td></tr>
+      <tr><td>Uber / Cabify</td><td>€ 25–40</td><td>25–40 min</td></tr>
+      <tr><td>Metrô linha 8 + baldeação</td><td>€ 5–6 por pessoa</td><td>40–60 min</td></tr>
+      <tr><td>Trem Cercanías C1</td><td>€ 2–3 por pessoa</td><td>30–40 min</td></tr>
+    </table>
+    <div class="grid2" style="margin-top:10px">
+      <a class="btn alt" target="_blank" rel="noopener" href="https://www.cabify.com/es">Cabify</a>
+      <a class="btn alt" target="_blank" rel="noopener" href="https://www.metromadrid.es/en">Metrô Madri</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>🏨 Chegada em Barcelona (trem, 14/01) → Hostal Bedmates</h3>
+    <p>O hostal fica em <b>Carrer de Vila i Vilà, 79</b>, no Poble-sec. Da estação <b>Barcelona Sants</b>: táxi ou app (~10 min, € 10–15) é o mais fácil com malas, ou metrô linha <b>L3</b> até <b>Poble Sec</b> ou <b>Paral·lel</b> e caminhada curta. Confirme no mapa.</p>
+    <a class="btn alt" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Hostal+Apartamentos+Bedmates+Carrer+de+Vila+i+Vil%C3%A0+79+Barcelona">Abrir hostal no mapa</a>
+  </div>
+
+  <div class="card">
+    <h3>🏠 Chegada em Valência (trem, 10/01) → casa do Lipegon</h3>
+    <p>Rua: <b>Gran Via Fernando el Católico</b> (número e porta no campo de endereços, em Início). Da estação (Joaquín Sorolla ou Valencia Nord), táxi ou app é o mais fácil com malas. Confirme o trajeto no mapa.</p>
+  </div>
+
+  <div class="card">
+    <h3>🚇 Dentro das cidades</h3>
+    <div class="verdict"><b>Melhor:</b> metrô e ônibus (barato, frequente, seguro). Aplicativo só à noite ou quando alguém estiver cansado.</div>
+    <ul>
+      <li><b>Madri:</b> metrô excelente, viagem simples a partir de ~€ 1,50–2,00. Existe cartão de 10 viagens e passe turístico.</li>
+      <li><b>Valência:</b> centro e a Cidade das Artes se fazem a pé ou de bicicleta. Metrô e ônibus baratos.</li>
+      <li><b>Barcelona:</b> cartão <i>T-casual</i> (10 viagens) é o mais prático. Metrô cobre quase tudo.</li>
+      <li><b>Cuidado:</b> em metrô e pontos turísticos lotados (principalmente Barcelona) tem batedor de carteira. Bolsa fechada, na frente do corpo.</li>
+    </ul>
+    <div class="grid2">
+      <a class="btn alt" target="_blank" rel="noopener" href="https://www.tmb.cat/en/barcelona-fares-metro-bus">Cartões Barcelona</a>
+      <a class="btn alt" target="_blank" rel="noopener" href="https://www.metrovalencia.es/en/">Metrô Valência</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>🚄 Madri → Valência (~10 jan)</h3>
+    <div class="verdict"><b>Melhor:</b> trem de alta velocidade comprado antes. Leva 1h40 a 2h, de centro a centro.</div>
+    <table>
+      <tr><th>Opção</th><th>Valor típico</th><th>Tempo</th></tr>
+      <tr><td>Trem Ouigo (econômico)</td><td>€ 10–35</td><td>~2h</td></tr>
+      <tr><td>Trem Iryo</td><td>€ 15–50</td><td>~1h45</td></tr>
+      <tr><td>Trem Renfe AVE</td><td>€ 20–60</td><td>~1h40</td></tr>
+      <tr><td>Ônibus (Alsa, Flixbus)</td><td>€ 12–25</td><td>~4h</td></tr>
+      <tr><td>Carro de app</td><td>€ 200+</td><td>~3h30</td></tr>
+    </table>
+    <p class="muted" style="margin-top:8px">Dica: a Ouigo cobra extra por mala grande. Some isso ao preço. Compare o total.</p>
+    <div class="grid2">
+      <a class="btn" target="_blank" rel="noopener" href="https://www.renfe.com/es/en">Renfe</a>
+      <a class="btn" target="_blank" rel="noopener" href="https://iryo.eu/es">Iryo</a>
+      <a class="btn" target="_blank" rel="noopener" href="https://ouigo.com/es/">Ouigo</a>
+      <a class="btn alt" target="_blank" rel="noopener" href="https://www.thetrainline.com/">Trainline (compara todos)</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>🚄 Valência → Barcelona (~14 jan)</h3>
+    <div class="verdict"><b>Melhor:</b> trem. Cerca de 3h a 3h30 sem estresse de aeroporto. Avião só compensa se o preço for muito baixo, porque com aeroporto, segurança e deslocamento passa de 4h no total.</div>
+    <table>
+      <tr><th>Opção</th><th>Valor típico</th><th>Tempo</th></tr>
+      <tr><td>Trem (Renfe / Iryo)</td><td>€ 25–60</td><td>~3h–3h30</td></tr>
+      <tr><td>Ônibus (Flixbus, Alsa)</td><td>€ 15–30</td><td>~4h–5h</td></tr>
+      <tr><td>Avião (Vueling e outras)</td><td>€ 30–90</td><td>1h voo + ~3h aeroportos</td></tr>
+      <tr><td>Carro alugado</td><td>€ 60–100 + pedágio e combustível</td><td>~3h30</td></tr>
+    </table>
+    <div class="grid2" style="margin-top:10px">
+      <a class="btn" target="_blank" rel="noopener" href="https://www.renfe.com/es/en">Renfe</a>
+      <a class="btn" target="_blank" rel="noopener" href="https://iryo.eu/es">Iryo</a>
+      <a class="btn alt" target="_blank" rel="noopener" href="https://www.thetrainline.com/">Trainline</a>
+      <a class="btn alt" target="_blank" rel="noopener" href="https://www.flixbus.es/">Flixbus</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>🛫 20 jan — Barcelona → aeroporto (El Prat)</h3>
+    <div class="verdict"><b>Melhor:</b> carro de app ou táxi (€ 30–45) se a hora do voo for cedo ou com malas pesadas. Senão, o Aerobús ou o trem R2 Nord.</div>
+    <ul>
+      <li>Aerobús: ~€ 7–8 por pessoa, ~35 min. Para quem está no Poble-sec, o ponto mais perto é a <b>Praça Espanya</b> (e também tem na Praça Catalunha).</li>
+      <li>Trem R2 Nord: ~€ 4–5, ~25 min, sai de Sants / Passeig de Gràcia.</li>
+      <li>Chegue ao aeroporto <b>3 horas antes</b> (voo internacional).</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>🚌 Bate-voltas</h3>
+    <p>Trem ou ônibus ganha do carro quase sempre: estacionar nos centros históricos é difícil e caro, e Madri e Barcelona têm zonas de baixa emissão com restrição.</p>
+    <p><b>Carro alugado só faz sentido</b> se quiserem combinar vários lugares pequenos no mesmo dia (ex.: Segóvia + Ávila) ou ir a Montserrat. Para o resto: trem.</p>
+    <div class="grid2">
+      <a class="btn alt" target="_blank" rel="noopener" href="https://www.omio.com.br/">Omio (trem, ônibus, voo)</a>
+      <a class="btn alt" target="_blank" rel="noopener" href="https://www.rome2rio.com/">Rome2Rio (compara tudo)</a>
+      <a class="btn alt" target="_blank" rel="noopener" href="https://www.alsa.com/en/web/bus/home">Alsa (ônibus)</a>
+      <a class="btn alt" target="_blank" rel="noopener" href="https://www.blablacar.es/">BlaBlaCar</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>✅ Regra para economizar</h3>
+    <ul>
+      <li>Compare sempre o <b>total</b> (preço + mala + tempo de chegada ao aeroporto/estação).</li>
+      <li>Compre os dois trens principais <b>já</b>. Eles só ficam mais caros perto da data.</li>
+      <li>Bate-voltas curtos (Toledo, Segóvia, Escorial) podem ser comprados no dia, mas em feriado compre antes.</li>
+      <li>Escolha horário depois das 9h: mais fácil para todos e muitas vezes mais barato.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ VOO E MALA ============ -->
+<section class="page" id="p-voo">
+  <h2>Voo e mala</h2>
+
+  <div class="card">
+    <h3>✈️ Os voos</h3>
+    <p><b>Ida:</b> quinta-feira 31/12 — São Paulo (GRU) → Madri. Chega na sexta 01/01 (a Espanha está 4h à frente).<br>
+    <b>Volta:</b> quarta-feira 20/01 — Barcelona → São Paulo.</p>
+    <p class="muted">Anote horários e códigos de reserva em <a href="#inicio">Início → Meus endereços e códigos</a>. Confirme o horário com a companhia 48h antes.</p>
+    <ul>
+      <li>Chegar ao aeroporto <b>3 horas antes</b> (voo internacional). Em 31/12 o aeroporto costuma estar cheio.</li>
+      <li>Fazer o <b>check-in online</b> assim que abrir (geralmente 24–48h antes) e escolher assentos juntos. Se alguém precisar levantar mais, peça corredor.</li>
+      <li>Se alguém precisar de ajuda, peça <b>assistência especial (cadeira de rodas / acompanhamento)</b> à companhia com antecedência. É grátis.</li>
+      <li>No voo longo: água, caminhar a cada 2h, meia de compressão e roupa de camadas (o avião é frio).</li>
+      <li>Para ajustar o sono: dormir no avião e, na chegada, ficar acordado até a noite de Madri.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>📄 Documentos (levar na mão, nunca na mala despachada)</h3>
+    <label class="check"><input type="checkbox" data-k="d1"><span><b>Passaporte</b> dos 3 (válido por mais de 3 meses depois de 20/01)</span></label>
+    <label class="check"><input type="checkbox" data-k="d2"><span><b>Passagem de volta</b> impressa ou salva no celular (a imigração pode pedir)</span></label>
+    <label class="check"><input type="checkbox" data-k="d3"><span><b>Endereço onde vão ficar</b> em Madri, Valência e Barcelona, escrito. Salvar também a reserva de Barcelona.</span></label>
+    <label class="check"><input type="checkbox" data-k="d4"><span><b>Seguro viagem</b> (apólice em PDF e telefone de emergência)</span></label>
+    <label class="check"><input type="checkbox" data-k="d5"><span><b>Comprovante de dinheiro</b> (cartão Wise, extrato). A regra geral é ter cerca de € 100 por pessoa por dia.</span></label>
+    <label class="check"><input type="checkbox" data-k="d6"><span><b>Carta da Priscila</b> convidando para ficar na casa dela, com cópia do documento dela (a imigração pode pedir em estadia com parentes — confirme a regra atual)</span></label>
+    <label class="check"><input type="checkbox" data-k="d7"><span><b>Cópia digital</b> de tudo (e-mail para si mesmo e para a Priscila) + cópia impressa separada dos originais</span></label>
+    <label class="check"><input type="checkbox" data-k="d8"><span><b>ETIAS / regras de entrada:</b> confira no <a href="https://travel-europe.europa.eu/etias_en" target="_blank" rel="noopener">site oficial</a> se já é exigido</span></label>
+    <div class="warn" style="margin-top:10px">Nas regras de entrada na Europa há mudanças recentes (registro digital de entrada e saída, ETIAS). Confira os sites oficiais perto da data.</div>
+  </div>
+
+  <div class="card" style="border:3px solid var(--accent)">
+    <h3>🎫 O que a sua passagem inclui (por pessoa)</h3>
+    <table>
+      <tr><th>Peça</th><th>Tamanho</th><th>Peso</th><th>Onde vai</th></tr>
+      <tr><td><b>1 item pessoal</b> (mochila ou bolsa)</td><td>40 × 30 × 15 cm</td><td>—</td><td>Debaixo do assento</td></tr>
+      <tr><td><b>1 mala de cabine</b></td><td>56 × 40 × 25 cm</td><td><b>até 10 kg</b></td><td>No compartimento de cima</td></tr>
+    </table>
+    <div class="warn" style="margin-top:10px"><b>Não há mala despachada de 23 kg incluída.</b> Corrigi a versão anterior da página, que dizia 23 kg. Total por pessoa: 2 peças, uns 10 kg na mala + o item pessoal.</div>
+    <ul>
+      <li>Meça e pese a mala de cabine em casa. A companhia pode medir no portão e cobrar caro se passar.</li>
+      <li>O texto da sua passagem diz que <b>para outras companhias vale a regra de cada uma</b>. Se algum trecho for de outra empresa (por exemplo, o voo longo ou um trecho com conexão), confira a bagagem dele separadamente.</li>
+      <li>Confira também se esta regra vale para o <b>voo longo São Paulo → Madri</b> e para a <b>volta Barcelona → São Paulo</b>. Para um voo internacional longo, é comum que a tarifa mais barata não inclua mala despachada.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>🧳 20 dias com 10 kg: dá, mas pense antes</h3>
+    <p>Três pessoas por 20 dias com só mala de cabine é possível, porque vocês vão lavar roupa nas casas onde vão ficar. Mas no frio as roupas pesam mais, e a volta tem compras e liquidações.</p>
+    <div class="verdict"><b>Sugestão:</b> comprar <b>1 ou 2 malas despachadas</b> para o grupo, <b>antes</b> do embarque, pelo site ou app da companhia. No balcão do aeroporto sai bem mais caro. Compare o valor por mala (ida e volta) com o peso que vocês realmente precisam.</div>
+    <ul>
+      <li>Com mala despachada de 23 kg: leve os casacos mais pesados e os itens de volume ali.</li>
+      <li>Sem mala despachada: <b>vista o casaco mais pesado e o tênis no avião</b> (a roupa que você veste não conta no peso).</li>
+      <li>Comprar mala extra só na ida costuma ser mais barato que esperar. Veja também o custo para a volta.</li>
+      <li>Quem tem mais remédio ou roupa pode ficar com a mala despachada comprada.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>🎒 O que vai na mão e no item pessoal</h3>
+    <div class="verdict"><b>Regra de ouro:</b> tudo que é importante ou que você não pode perder vai na mão.</div>
+    <ul>
+      <li><b>Item pessoal (debaixo do assento, 40×30×15):</b> documentos, cartão, celular, carregador, fone, remédios do dia, lanche seco, casaco leve</li>
+      <li><b>Remédios</b> de uso contínuo, na embalagem original, com a receita. Para as 3 semanas.</li>
+      <li><b>Uma troca de roupa</b> na mala de cabine, caso uma mala despachada atrase</li>
+      <li><b>Carregador portátil (power bank):</b> <b>só pode na cabine</b>, nunca na mala despachada</li>
+      <li><b>Líquidos:</b> frascos de até <b>100 ml</b> cada, todos juntos em <b>um saquinho transparente</b> de até 1 litro</li>
+      <li>Garrafa vazia (encher depois da segurança)</li>
+      <li>Lanche seco (castanhas, barrinhas). <b>Fruta fresca, carne e queijo não entram</b> na Europa vindos do Brasil</li>
+    </ul>
+    <p><span class="badge b-hard">Não pode na cabine</span> tesoura grande, canivete, faca, objetos cortantes, líquidos maiores que 100 ml, spray grande, isqueiro com gás grande.</p>
+    <p class="muted">Com só a mala de cabine, tudo o que for líquido (shampoo, creme, perfume) precisa ter até 100 ml. Pense em kit de viagem ou compre na chegada.</p>
+  </div>
+
+  <div class="card">
+    <h3>🧳 Se vocês comprarem mala despachada</h3>
+    <ul>
+      <li>Confira o peso no momento da compra (normalmente 23 kg) e pese em casa.</li>
+      <li><b>Deixe espaço livre</b> (uns 20%) para as compras da volta.</li>
+      <li><b>Identifique a mala:</b> fita colorida ou laço. Coloque um papel com seu nome e endereço de Madri <b>dentro</b> também.</li>
+      <li><b>Tire foto</b> da mala fechada e do código da etiqueta.</li>
+      <li>Um <b>AirTag</b> ou rastreador dentro da mala ajuda se ela se perder.</li>
+      <li>Cadeado com <b>TSA</b>.</li>
+      <li><b>Lítio:</b> baterias soltas, power bank e cigarro eletrônico <b>não vão na despachada</b>.</li>
+      <li><b>Frágeis e eletrônicos de valor:</b> sempre na mão.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>👕 Lista de roupa (para frio e 20 dias)</h3>
+    <p class="muted">Pense em <b>camadas</b>: roupa fina por baixo, blusa de lã no meio e casaco por cima. Vão lavar roupa nas casas onde vão ficar, então leve para 7 a 8 dias. Com só 10 kg por pessoa, escolha peças que combinam entre si e <b>vista o casaco e o tênis mais pesados no avião</b>.</p>
+    <label class="check"><input type="checkbox" data-k="m1"><span><b>Casaco quente</b> (corta-vento ou de pluma), 1 por pessoa</span></label>
+    <label class="check"><input type="checkbox" data-k="m2"><span><b>3–4 blusas de lã ou moletom</b></span></label>
+    <label class="check"><input type="checkbox" data-k="m3"><span><b>Camisetas térmicas / segunda pele</b> (2–3)</span></label>
+    <label class="check"><input type="checkbox" data-k="m4"><span><b>Calças:</b> 3 de uso diário, 1 mais arrumada para jantar</span></label>
+    <label class="check"><input type="checkbox" data-k="m5"><span><b>Gorro, cachecol e luvas</b></span></label>
+    <label class="check"><input type="checkbox" data-k="m6"><span><b>Meias</b> grossas, 7–8 pares + roupa de baixo para 7 dias</span></label>
+    <label class="check"><input type="checkbox" data-k="m7"><span><b>Tênis confortável</b> (que já esteja usado, sem bolha) e um sapato fechado</span></label>
+    <label class="check"><input type="checkbox" data-k="m8"><span><b>Guarda-chuva pequeno</b> ou capa de chuva</span></label>
+    <label class="check"><input type="checkbox" data-k="m9"><span><b>Roupa de corrida:</b> legging térmica, blusa corta-vento, luvas finas, boné</span></label>
+    <label class="check"><input type="checkbox" data-k="m10"><span><b>Pijama quente</b> e chinelo para a casa (algumas casas são frias)</span></label>
+  </div>
+
+  <div class="card">
+    <h3>🔌 Eletrônicos e extras</h3>
+    <label class="check"><input type="checkbox" data-k="e1"><span><b>Adaptador de tomada</b> tipo C/F (Espanha usa 230 V). Leve 2 ou um benjamim.</span></label>
+    <label class="check"><input type="checkbox" data-k="e2"><span><b>Carregador do celular</b> e do power bank (confira se aceita 110–240 V)</span></label>
+    <label class="check"><input type="checkbox" data-k="e3"><span><b>Chip ou eSIM</b> com dados</span></label>
+    <label class="check"><input type="checkbox" data-k="e4"><span><b>Remédios:</b> básicos (dor, estômago, alergia), curativo, protetor labial, hidratante (ar seco de Madri)</span></label>
+    <label class="check"><input type="checkbox" data-k="e5"><span><b>Bolsa com zíper</b> para passeio, que fecha e fica na frente do corpo (anti-carteirista)</span></label>
+    <label class="check"><input type="checkbox" data-k="e6"><span><b>Presente</b> para quem vai receber vocês (algo do Brasil que não seja alimento de origem animal)</span></label>
+  </div>
+
+  <div class="card">
+    <h3>🛬 Na volta ao Brasil</h3>
+    <ul>
+      <li>Compras até <b>US$ 1.000 por pessoa</b> (por via aérea) entram sem imposto. Acima disso, declare. Guarde as notas fiscais.</li>
+      <li>Duty free: líquidos comprados no aeroporto têm saquinho lacrado. <b>Não abra</b> até chegar em casa se tiver conexão.</li>
+      <li>Atenção ao peso da mala: com as compras, ela vai pesar mais.</li>
+    </ul>
+    <p class="muted">Os limites e regras da Receita Federal mudam. Confira no site oficial perto da volta.</p>
+  </div>
+</section>
+
+<!-- ============ CLIMA E € ============ -->
+<section class="page" id="p-clima">
+  <h2>Clima</h2>
+  <div class="card">
+    <h3>Previsão automática (próximos 16 dias)</h3>
+    <p class="muted" id="wx-status">Carregando a previsão…</p>
+    <div style="overflow-x:auto"><table id="wx-table"></table></div>
+    <p class="muted" style="margin-top:8px">Atualiza sozinha toda vez que você abre a página (fonte: Open-Meteo). Linhas com ✈️ são dias da viagem. Cada célula mostra mínima / máxima e a chance de chuva. Para dias além de 16 à frente, veja a média típica de janeiro abaixo.</p>
+  </div>
+
+  <h3 style="margin-top:6px">Média típica de janeiro</h3>
+  <div class="card">
+    <table>
+      <tr><th>Cidade</th><th>Máx</th><th>Mín</th><th>Chuva</th></tr>
+      <tr><td><b>Madri</b></td><td>~10 °C</td><td>~1 °C</td><td>Pouca, seco</td></tr>
+      <tr><td><b>Valência</b></td><td>~16 °C</td><td>~7 °C</td><td>Pouca, muito sol</td></tr>
+      <tr><td><b>Barcelona</b></td><td>~13 °C</td><td>~5 °C</td><td>Pouca a média</td></tr>
+    </table>
+    <p class="muted" style="margin-top:8px">Valores aproximados de médias históricas. Pode ter dias bem mais frios (neve rara em Madri, geada é comum).</p>
+  </div>
+
+  <div class="card">
+    <h3>Previsão oficial (AEMET, Espanha)</h3>
+    <div class="grid2">
+      <a class="btn" target="_blank" rel="noopener" href="https://www.aemet.es/es/eltiempo/prediccion/municipios/madrid-id28079">Madri</a>
+      <a class="btn" target="_blank" rel="noopener" href="https://www.aemet.es/es/eltiempo/prediccion/municipios/valencia-id46250">Valência</a>
+      <a class="btn" target="_blank" rel="noopener" href="https://www.aemet.es/es/eltiempo/prediccion/municipios/barcelona-id08019">Barcelona</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>O que levar de roupa</h3>
+    <ul>
+      <li><b>Madri:</b> casaco quente de verdade, gorro, cachecol, luva. De manhã costuma estar perto de 0 °C. Camadas.</li>
+      <li><b>Valência:</b> bem mais ameno. Casaco leve e camadas. Dá para sentar ao sol.</li>
+      <li><b>Barcelona:</b> frio úmido perto do mar. Casaco médio, guarda-chuva pequeno.</li>
+      <li><b>Corrida:</b> legging térmica, luvas finas e uma blusa corta-vento.</li>
+      <li><b>Sapatos:</b> confortáveis e que não escorreguem. Calçada antiga fica lisa com umidade.</li>
+    </ul>
+  </div>
+
+  <h2>Euro e Wise</h2>
+  <div class="warn" id="fx-box"><b>Cotação automática:</b> <span id="fx-msg">buscando a cotação de hoje…</span><br><small>É a taxa de referência do Banco Central Europeu, parecida com a da Wise mas não igual. Para a taxa exata da Wise, abra o link abaixo e digite no campo.</small></div>
+
+  <div class="card">
+    <a class="btn red" target="_blank" rel="noopener" href="https://wise.com/br/currency-converter/eur-to-brl-rate">Ver cotação ao vivo na Wise (EUR → BRL)</a>
+    <label for="rate">Cotação: R$ por € 1</label>
+    <input id="rate" type="number" inputmode="decimal" step="0.01" value="6.00">
+    <label for="eur">Euros (€)</label>
+    <input id="eur" type="number" inputmode="decimal" step="0.01" placeholder="Ex.: 50">
+    <label for="brl">Reais (R$)</label>
+    <input id="brl" type="number" inputmode="decimal" step="0.01" placeholder="Ex.: 300">
+  </div>
+
+  <div class="card">
+    <h3>Preços comuns na Espanha (aprox.)</h3>
+    <table id="prices"></table>
+    <p class="muted" style="margin-top:8px">Convertido com a cotação digitada acima.</p>
+  </div>
+
+  <div class="card">
+    <h3>Dicas de dinheiro</h3>
+    <ul>
+      <li>Use o <b>cartão Wise</b> ou o Apple/Google Pay ligado a ele para pagar quase tudo.</li>
+      <li>Se a maquininha perguntar <b>"pagar em euro ou em real?"</b>, escolha <b>sempre euro</b>. Em real a conversão é pior.</li>
+      <li>Saque em caixa eletrônico: a Wise tem limite mensal de saques grátis. Confira no app antes. Evite caixas "Euronet".</li>
+      <li>Leve um pouco de dinheiro vivo (€ 100–200) para feiras e cafés pequenos.</li>
+      <li>Gorjeta não é obrigatória na Espanha. Deixar uns trocados é simpático, mas não esperado.</li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<nav>
+  <a href="#inicio" data-p="inicio"><span>🏠</span>Início</a>
+  <a href="#roteiro" data-p="roteiro"><span>🗓️</span>Roteiro</a>
+  <a href="#passeios" data-p="passeios"><span>📍</span>Passeios</a>
+  <a href="#transporte" data-p="transporte"><span>🚄</span>Transporte</a>
+  <a href="#voo" data-p="voo"><span>✈️</span>Voo e mala</a>
+  <a href="#clima" data-p="clima"><span>🌤️</span>Clima e €</a>
+</nav>
+
+<script>
+/* ---------- util ---------- */
+const store={
+  get(k,d){try{const v=localStorage.getItem(k);return v===null?d:v}catch(e){return d}},
+  set(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+};
+const maps=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
+
+/* ---------- tamanho da letra ---------- */
+const sizes=[18,21,24];
+let si=Math.min(2,Math.max(0,parseInt(store.get('fs','0'),10)||0));
+function applyFs(){document.documentElement.style.setProperty('--fs',sizes[si]+'px');document.getElementById('fsbtn').textContent=['A+','A++','A'][si]}
+document.getElementById('fsbtn').onclick=()=>{si=(si+1)%3;store.set('fs',si);applyFs()};
+applyFs();
+
+/* ---------- navegação por hash ---------- */
+const pages=['inicio','roteiro','passeios','transporte','voo','clima'];
+function route(){
+  let h=(location.hash||'').replace('#','');
+  if(!pages.includes(h))h='inicio';
+  pages.forEach(p=>{
+    document.getElementById('p-'+p).classList.toggle('on',p===h);
+  });
+  document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.dataset.p===h));
+  window.scrollTo(0,0);
+}
+addEventListener('hashchange',route);route();
+
+/* ---------- contagem regressiva ---------- */
+(function(){
+  const start=new Date(2026,11,31),end=new Date(2027,0,20),now=new Date();
+  const t0=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+  const d=Math.round((start-t0)/864e5);
+  const L=document.getElementById('cd-label'),N=document.getElementById('cd-num'),S=document.getElementById('cd-sub');
+  if(d>0){N.textContent=d;S.textContent=d===1?'dia para o embarque (31/12, saída de São Paulo)':'dias para o embarque (31/12, saída de São Paulo)'}
+  else if(t0<=end){const n=Math.round((t0-start)/864e5)+1;L.textContent='Hoje é o';N.textContent='Dia '+n;S.textContent='da viagem (termina em 20/01)'}
+  else{L.textContent='';N.textContent='Viagem concluída';S.textContent=''}
+})();
+
+/* ---------- checklist e notas (salvos no celular) ---------- */
+document.querySelectorAll('input[data-k]').forEach(c=>{
+  c.checked=store.get('chk-'+c.dataset.k,'0')==='1';
+  c.addEventListener('change',()=>store.set('chk-'+c.dataset.k,c.checked?'1':'0'));
+});
+document.querySelectorAll('textarea[data-note]').forEach(t=>{
+  t.value=store.get('note-'+t.id,t.id==='n-valencia'?'Casa do Lipegon\nGran Via Fernando el Católico, número: \nPorta: \nTel.: ':t.id==='n-bcn'?'Hostal & Apartamentos Bedmates\n79 Carrer de Vila i Vilà, Sants-Montjuïc, 08004 Barcelona\nTel. +34 661 406 911\nCódigo da reserva: ':'');
+  t.addEventListener('input',()=>store.set('note-'+t.id,t.value));
+});
+
+/* botão "abrir no mapa" dos endereços: monta o link no próprio aparelho, nada é enviado */
+document.querySelectorAll('a[data-map]').forEach(a=>{
+  const upd=()=>{
+    const t=document.getElementById(a.dataset.map).value;
+    const q=t.split('\n').map(x=>x.trim()).filter(x=>x&&!/^(tel|telefone|código|codigo|porta|puerta|casa d[oa])\b/i.test(x)).join(', ').replace(/(número|numero):\s*/gi,'').replace(/[\s,]+$/,'');
+    a.href=q?maps(q):'#inicio';
+    a.removeAttribute('target');if(q)a.target='_blank';
+  };
+  a.addEventListener('click',e=>{upd();if(!a.href.includes('google.com')){e.preventDefault();a.textContent='✏️ Escreva o endereço no campo acima'}});
+  a.addEventListener('pointerdown',upd);a.addEventListener('focus',upd);
+  document.getElementById(a.dataset.map).addEventListener('input',upd);
+  upd();
+});
+
+/* ---------- roteiro ---------- */
+const days=[
+ {d:'31',m:'dez',city:'fly',cl:'c-fly',cn:'Voo',t:'Embarque em São Paulo',easy:'Chegar ao aeroporto 3h antes. Roupa confortável e casaco na mala de mão.',extra:'Baixar mapas offline de Madri, Valência e Barcelona no celular.'},
+ {d:'1',m:'jan',city:'mad',cl:'c-mad',cn:'Madri',t:'Chegada e descanso',easy:'Chegar, almoçar leve, dormir cedo. Feriado: quase tudo fechado.',extra:'Passeio curto de 30 min pelo bairro para ajustar o horário do corpo.'},
+ {d:'2',m:'jan',city:'mad',cl:'c-mad',cn:'Madri',t:'Centro histórico, devagar',easy:'Puerta del Sol, Plaza Mayor, Mercado de San Miguel, chocolate com churros.',extra:'Palácio Real e Catedral da Almudena por fora.'},
+ {d:'3',m:'jan',city:'mad',cl:'c-mad',cn:'Madri',t:'Retiro e arte',easy:'Parque do Retiro e Palácio de Cristal. Corrida de manhã no Retiro.',extra:'Museu do Prado ou Reina Sofía (Guernica + prédio de Jean Nouvel).'},
+ {d:'4',m:'jan',city:'mad',cl:'c-mad',cn:'Madri',t:'Arquitetura moderna de Madri',easy:'Estação de Atocha (jardim tropical), CaixaForum (jardim vertical).',extra:'Torres Blancas, Gimnasio Maravillas, Torres KIO. Dia para os fãs de arquitetura.'},
+ {d:'5',m:'jan',city:'mad',cl:'c-mad',cn:'Madri',t:'Dia calmo + Cabalgata de Reyes',easy:'Descansar de dia. À noite, ver o desfile dos Reis Magos (chegar cedo, fica lotado).',extra:'Madrid Río à tarde.'},
+ {d:'6',m:'jan',city:'mad',cl:'c-mad',cn:'Madri',t:'Día de Reyes',easy:'Roscón de reyes no café da manhã. Passeio sem pressa. Muita coisa fechada.',extra:'Parques e passeios ao ar livre.'},
+ {d:'7',m:'jan',city:'mad',cl:'c-mad',cn:'Madri',t:'Bate-volta: Toledo',easy:'Trem rápido, ~35 min. Cidade antiga cheia de ladeira: ir de ônibus turístico ou táxi dentro.',extra:'Mirante do Vale + catedral.'},
+ {d:'8',m:'jan',city:'mad',cl:'c-mad',cn:'Madri',t:'Bate-volta: Segóvia',easy:'Trem ~30 min. Aqueduto romano e Alcázar. Cordeiro assado no almoço.',extra:'Ávila (muralhas) no mesmo dia só com carro.'},
+ {d:'9',m:'jan',city:'mad',cl:'c-mad',cn:'Madri',t:'Liquidações e últimas compras',easy:'Rebajas na Gran Vía e Calle Serrano. Jantar tranquilo e arrumar as malas.',extra:'El Escorial (mosteiro de Juan de Herrera).'},
+ {d:'10',m:'jan',city:'val',cl:'c-val',cn:'Madri → Valência',t:'Trem para Valência',easy:'Trem da manhã (~2h). Chegar e descansar.',extra:'Passeio de fim de tarde na Praça da Virgem.'},
+ {d:'11',m:'jan',city:'val',cl:'c-val',cn:'Valência',t:'Cidade das Artes e Ciências',easy:'Obra de Calatrava e Félix Candela. Plano e fácil de caminhar.',extra:'Corrida de manhã no Jardín del Turia (9 km de parque).'},
+ {d:'12',m:'jan',city:'val',cl:'c-val',cn:'Valência',t:'Centro histórico',easy:'Mercado Central, Lonja de la Seda (UNESCO), Estação do Norte, catedral.',extra:'Veles e Vents (David Chipperfield) no porto.'},
+ {d:'13',m:'jan',city:'val',cl:'c-val',cn:'Valência',t:'Albufera ou praia',easy:'Paella de verdade na Albufera. Passeio de barco ao pôr do sol.',extra:'Sagunto (castelo) ou Xàtiva.'},
+ {d:'14',m:'jan',city:'bcn',cl:'c-bcn',cn:'Valência → Barcelona',t:'Trem para Barcelona',easy:'Trem da manhã (~3h30). Check-in no Hostal Bedmates (Carrer de Vila i Vilà, 79) e descanso.',extra:'Passeio pelo Bairro Gótico à noite.'},
+ {d:'15',m:'jan',city:'bcn',cl:'c-bcn',cn:'Barcelona',t:'Gaudí 1: Sagrada Família',easy:'Ingresso com horário marcado. Depois Hospital de Sant Pau (modernismo).',extra:'Casa Milà (La Pedrera).'},
+ {d:'16',m:'jan',city:'bcn',cl:'c-bcn',cn:'Barcelona',t:'Gaudí 2: Casas',easy:'Casa Batlló e Passeig de Gràcia.',extra:'Casa Vicens e Palau Güell.'},
+ {d:'17',m:'jan',city:'bcn',cl:'c-bcn',cn:'Barcelona',t:'Park Güell e Montjuïc',easy:'Park Güell (ingresso marcado, tem subida). Pavilhão Mies van der Rohe, a poucos minutos do hostal, em Montjuïc.',extra:'Corrida na Carretera de les Aigües, vista incrível.'},
+ {d:'18',m:'jan',city:'bcn',cl:'c-bcn',cn:'Barcelona',t:'Bate-volta: Girona ou Sitges',easy:'Sitges: praia e vilarejo, trem 35 min. Girona: trem rápido 40 min, cidade medieval.',extra:'Figueres (Museu Dalí) ou Montserrat.'},
+ {d:'19',m:'jan',city:'bcn',cl:'c-bcn',cn:'Barcelona',t:'Arquitetura contemporânea e compras',easy:'Torre Glòries (Nouvel), MACBA, Mercat de Santa Caterina. Arrumar as malas.',extra:'Corrida na Barceloneta e Parc de la Ciutadella.'},
+ {d:'20',m:'jan',city:'fly',cl:'c-fly',cn:'Volta',t:'Voo Barcelona → São Paulo',easy:'Sair para o aeroporto com folga. Chegar 3h antes.',extra:''}
+];
+document.getElementById('roteiro-list').innerHTML=days.map(x=>`
+<div class="card day">
+  <div class="d"><b>${x.d}</b><small>${x.m}</small></div>
+  <div class="c">
+    <div class="city ${x.cl}">${x.cn}</div>
+    <h3>${x.t}</h3>
+    <p><span class="badge b-ok">Plano leve</span><br>${x.easy}</p>
+    ${x.extra?`<p style="margin:0"><span class="badge b-tag">Se der vontade</span><br>${x.extra}</p>`:''}
+  </div>
+</div>`).join('');
+
+/* ---------- passeios ---------- */
+/* e: L leve, M moderado, P puxado. types: arq, corrida, bate, comida */
+const P=[
+ // Madri
+ {n:'Palácio de Cristal (Retiro)',c:'Madri',e:'L',t:['arq'],d:'Estufa de vidro e ferro (1887) dentro do Retiro. Lindo e plano.',q:'Palacio de Cristal Retiro Madrid'},
+ {n:'Estação de Atocha (Rafael Moneo)',c:'Madri',e:'L',t:['arq'],d:'Estação histórica com um jardim tropical dentro e ampliação de Moneo.',q:'Estación de Atocha Madrid'},
+ {n:'Museu Reina Sofía (ampliação de Jean Nouvel)',c:'Madri',e:'L',t:['arq'],d:'Guernica de Picasso e o anexo de Nouvel, com teto vermelho flutuante.',q:'Museo Reina Sofía Madrid'},
+ {n:'CaixaForum (Herzog & de Meuron)',c:'Madri',e:'L',t:['arq'],d:'Antiga usina elétrica com tijolo e ferro e o famoso jardim vertical.',q:'CaixaForum Madrid'},
+ {n:'Torres Blancas (Sáenz de Oiza)',c:'Madri',e:'L',t:['arq'],d:'Torre orgânica de concreto de 1968. Ver por fora.',q:'Torres Blancas Madrid'},
+ {n:'Gimnasio Maravillas (Alejandro de la Sota)',c:'Madri',e:'L',t:['arq'],d:'Obra importante do modernismo espanhol, fachada em tijolo de vidro.',q:'Gimnasio Colegio Maravillas Madrid'},
+ {n:'Torres KIO (Puerta de Europa)',c:'Madri',e:'L',t:['arq'],d:'Duas torres inclinadas, uma das imagens da Madri moderna.',q:'Puerta de Europa Madrid'},
+ {n:'Gran Vía e Edifício Metrópolis',c:'Madri',e:'L',t:['arq'],d:'Avenida cheia de prédios do início do século 20. Olhar para cima.',q:'Edificio Metrópolis Madrid'},
+ {n:'Matadero Madrid',c:'Madri',e:'M',t:['arq'],d:'Antigo matadouro reformado como centro cultural. Bom exemplo de reuso.',q:'Matadero Madrid'},
+ {n:'Palácio Real e Catedral da Almudena',c:'Madri',e:'M',t:['arq'],d:'Maior palácio real da Europa Ocidental em uso. Vale por fora também.',q:'Palacio Real de Madrid'},
+ {n:'Museu do Prado',c:'Madri',e:'M',t:['arq'],d:'Prédio neoclássico de Juan de Villanueva com arte de Velázquez e Goya. Tem bancos para descansar.',q:'Museo del Prado'},
+ {n:'Mercado de San Miguel',c:'Madri',e:'L',t:['comida'],d:'Mercado de ferro e vidro com petiscos. Lota nos fins de semana.',q:'Mercado de San Miguel Madrid'},
+ {n:'Parque do Retiro',c:'Madri',e:'L',t:['corrida'],d:'Volta de ~4 km no perímetro. Terra batida e árvores. O melhor lugar para correr.',q:'Parque del Retiro Madrid'},
+ {n:'Madrid Río',c:'Madri',e:'L',t:['corrida'],d:'Parque ao longo do rio Manzanares. Plano, ciclovia, 10 km+ fácil.',q:'Madrid Río'},
+ {n:'Casa de Campo',c:'Madri',e:'M',t:['corrida'],d:'Parque enorme com trilhas de terra. Corrida mais longa.',q:'Casa de Campo Madrid'},
+ {n:'Toledo',c:'Madri',e:'M',t:['bate','arq'],d:'Cidade medieval patrimônio da UNESCO. Trem rápido ~35 min. Muita ladeira: use ônibus turístico.',q:'Toledo Spain'},
+ {n:'Segóvia',c:'Madri',e:'M',t:['bate','arq'],d:'Aqueduto romano, Alcázar de conto de fadas. Trem ~30 min.',q:'Acueducto de Segovia'},
+ {n:'El Escorial',c:'Madri',e:'M',t:['bate','arq'],d:'Mosteiro renascentista de Juan de Herrera, enorme. ~1h de trem + ônibus.',q:'Monasterio de El Escorial'},
+ {n:'Aranjuez',c:'Madri',e:'L',t:['bate','arq'],d:'Palácio real e jardins plano. Trem Cercanías ~45 min. Bom para dia tranquilo.',q:'Palacio Real de Aranjuez'},
+ {n:'Alcalá de Henares',c:'Madri',e:'L',t:['bate','arq'],d:'Cidade universitária UNESCO, cidade de Cervantes. Cercanías ~40 min.',q:'Alcalá de Henares'},
+ {n:'Cuenca',c:'Madri',e:'M',t:['bate','arq'],d:'Casas Colgadas sobre o precipício e museu de arte abstrata. Trem ~1h.',q:'Casas Colgadas Cuenca'},
+ {n:'Ávila',c:'Madri',e:'M',t:['bate','arq'],d:'Muralhas medievais completas. Trem ~1h30. Frio no inverno.',q:'Murallas de Ávila'},
+ {n:'Saragoça (Zaragoza)',c:'Madri',e:'P',t:['bate','arq'],d:'Aljafería, Basílica del Pilar e o Pavilhão da ponte de Zaha Hadid. Trem rápido ~1h15.',q:'Zaragoza Pabellón Puente Zaha Hadid'},
+ // Valência
+ {n:'Cidade das Artes e das Ciências (Calatrava)',c:'Valência',e:'L',t:['arq'],d:'Conjunto futurista de Santiago Calatrava. Plano, fácil de caminhar.',q:'Ciudad de las Artes y las Ciencias Valencia'},
+ {n:'L\'Oceanogràfic (Félix Candela)',c:'Valência',e:'L',t:['arq'],d:'Maior aquário da Europa, estruturas em casca de Candela.',q:'Oceanogràfic Valencia'},
+ {n:'Lonja de la Seda',c:'Valência',e:'L',t:['arq'],d:'Gótico civil, patrimônio da UNESCO. Colunas torcidas lindas.',q:'Lonja de la Seda Valencia'},
+ {n:'Mercado Central',c:'Valência',e:'L',t:['arq','comida'],d:'Modernismo valenciano em ferro e vidro. Frutas e petiscos.',q:'Mercado Central Valencia'},
+ {n:'Estação do Norte',c:'Valência',e:'L',t:['arq'],d:'Estação modernista, cheia de azulejos e detalhes.',q:'Estación del Norte Valencia'},
+ {n:'Veles e Vents (David Chipperfield)',c:'Valência',e:'L',t:['arq'],d:'Edifício de lajes brancas sobrepostas no porto.',q:'Veles e Vents Valencia'},
+ {n:'Jardín del Turia',c:'Valência',e:'L',t:['corrida'],d:'Antigo leito do rio vira parque de 9 km. Plano, perfeito para correr.',q:'Jardín del Turia Valencia'},
+ {n:'Paseo Marítimo e praia da Malvarrosa',c:'Valência',e:'L',t:['corrida'],d:'Corrida de frente ao mar, plano.',q:'Playa de la Malvarrosa Valencia'},
+ {n:'Albufera',c:'Valência',e:'L',t:['bate','comida'],d:'Lagoa e arrozais. Paella tradicional e pôr do sol de barco. Ônibus ~30 min.',q:'Albufera de Valencia'},
+ {n:'Sagunto',c:'Valência',e:'M',t:['bate'],d:'Castelo e teatro romano. Trem ~30 min.',q:'Castillo de Sagunto'},
+ {n:'Xàtiva',c:'Valência',e:'M',t:['bate'],d:'Castelo medieval com vista, trem ~45 min.',q:'Castillo de Xàtiva'},
+ // Barcelona
+ {n:'Sagrada Família (Gaudí)',c:'Barcelona',e:'M',t:['arq'],d:'Obra-prima. Reservar ingresso com horário. Dê 2h.',q:'Sagrada Família Barcelona'},
+ {n:'Casa Batlló (Gaudí)',c:'Barcelona',e:'L',t:['arq'],d:'Fachada de ossos e escamas. Visita guiada com realidade aumentada.',q:'Casa Batlló Barcelona'},
+ {n:'Casa Milà - La Pedrera (Gaudí)',c:'Barcelona',e:'L',t:['arq'],d:'Prédio de pedra ondulada e telhado com chaminés-esculturas.',q:'Casa Milà La Pedrera Barcelona'},
+ {n:'Park Güell (Gaudí)',c:'Barcelona',e:'P',t:['arq'],d:'Muita subida. Reservar ingresso. Se o cansaço pesar, ir de táxi até a entrada principal.',q:'Park Güell Barcelona'},
+ {n:'Casa Vicens (Gaudí)',c:'Barcelona',e:'L',t:['arq'],d:'Primeira casa de Gaudí. Menos lotada e linda.',q:'Casa Vicens Barcelona'},
+ {n:'Palau Güell (Gaudí)',c:'Barcelona',e:'L',t:['arq'],d:'Palácio no Raval, interior surpreendente.',q:'Palau Güell Barcelona'},
+ {n:'Hospital de Sant Pau (Domènech i Montaner)',c:'Barcelona',e:'L',t:['arq'],d:'Complexo modernista UNESCO. Pouca gente. Jardins planos.',q:'Hospital de Sant Pau Barcelona'},
+ {n:'Palau de la Música Catalana',c:'Barcelona',e:'L',t:['arq'],d:'Sala de concertos modernista com vitral. Visita guiada.',q:'Palau de la Música Catalana'},
+ {n:'Pavilhão Mies van der Rohe',c:'Barcelona',e:'L',t:['arq'],d:'Ícone do modernismo (1929). Pequeno e essencial para arquitetos.',q:'Pabellón Mies van der Rohe Barcelona'},
+ {n:'Torre Glòries (Jean Nouvel)',c:'Barcelona',e:'L',t:['arq'],d:'Torre-obus que marca o skyline. Ver por fora ou subir.',q:'Torre Glòries Barcelona'},
+ {n:'MACBA (Richard Meier)',c:'Barcelona',e:'L',t:['arq'],d:'Museu branco de Meier, praça famosa por skatistas.',q:'MACBA Barcelona'},
+ {n:'Mercat de Santa Caterina (Miralles)',c:'Barcelona',e:'L',t:['arq','comida'],d:'Mercado com cobertura ondulada colorida de Enric Miralles.',q:'Mercat de Santa Caterina Barcelona'},
+ {n:'Fundació Joan Miró (Josep Lluís Sert)',c:'Barcelona',e:'M',t:['arq'],d:'Edifício racionalista branco em Montjuïc. Vista da cidade.',q:'Fundació Joan Miró Barcelona'},
+ {n:'Torre de Collserola (Norman Foster)',c:'Barcelona',e:'M',t:['arq'],d:'Torre de telecomunicações de Foster no alto da cidade.',q:'Torre de Collserola Barcelona'},
+ {n:'Barceloneta e Passeig Marítim',c:'Barcelona',e:'L',t:['corrida'],d:'Corrida plana de frente ao mar, vários km.',q:'Passeig Marítim Barceloneta Barcelona'},
+ {n:'Parc de la Ciutadella',c:'Barcelona',e:'L',t:['corrida'],d:'Parque central, bom para trote leve de manhã.',q:'Parc de la Ciutadella Barcelona'},
+ {n:'Carretera de les Aigües',c:'Barcelona',e:'M',t:['corrida'],d:'Trilha plana na encosta com vista para a cidade e o mar. Corredores adoram.',q:'Carretera de les Aigües Barcelona'},
+ {n:'Montjuïc',c:'Barcelona',e:'M',t:['corrida'],d:'Colina com parques e subidas. Corrida mais forte.',q:'Montjuïc Barcelona'},
+ {n:'Girona',c:'Barcelona',e:'M',t:['bate','arq'],d:'Cidade medieval e casas coloridas sobre o rio. Trem rápido ~40 min.',q:'Girona Spain'},
+ {n:'Sitges',c:'Barcelona',e:'L',t:['bate'],d:'Vila à beira-mar, plano e relaxante. Trem ~35 min.',q:'Sitges Spain'},
+ {n:'Figueres: Teatro-Museu Dalí',c:'Barcelona',e:'M',t:['bate','arq'],d:'Museu surreal. Trem ~1h até Figueres.',q:'Teatro-Museo Dalí Figueres'},
+ {n:'Montserrat',c:'Barcelona',e:'P',t:['bate'],d:'Mosteiro na montanha. Trem + cremalheira ~1h15. Frio e vento.',q:'Montserrat Monastery'},
+ {n:'Colònia Güell (cripta de Gaudí)',c:'Barcelona',e:'M',t:['bate','arq'],d:'Cripta inacabada de Gaudí, laboratório da Sagrada Família. Trem FGC ~30 min.',q:'Colònia Güell Santa Coloma de Cervelló'},
+ {n:'Tarragona',c:'Barcelona',e:'M',t:['bate','arq'],d:'Anfiteatro e ruínas romanas junto ao mar. Trem ~1h.',q:'Tarragona Spain'}
+];
+const eMap={L:['Leve','b-ok'],M:['Moderado','b-mid'],P:['Puxado','b-hard']};
+const tMap={arq:'Arquitetura',corrida:'Corrida',bate:'Bate-volta',comida:'Comida'};
+let fCity='Todas',fType='Todos';
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function loadMine(){try{const a=JSON.parse(store.get('myplaces','[]'));return Array.isArray(a)?a:[]}catch(e){return []}}
+let mine=loadMine();
+const saveMine=()=>store.set('myplaces',JSON.stringify(mine));
+function urlOf(p){
+  if(p.mine&&p.link){return /^https?:\/\//i.test(p.link)?p.link:maps(p.link+' '+(p.c==='Outra'?'':p.c))}
+  return maps(p.q||(p.n+' '+p.c));
+}
+function shareText(p){return '📍 '+p.n+' ('+p.c+')'+(p.d?'\n'+p.d:'')+'\n'+urlOf(p)}
+function chips(id,list,cur,set){
+  const el=document.getElementById(id);
+  el.innerHTML=list.map(x=>`<button class="chip ${x===cur?'on':''}" data-v="${x}">${x}</button>`).join('');
+  el.querySelectorAll('button').forEach(b=>b.onclick=()=>{set(b.dataset.v);render()});
+}
+let shown=[];
+function render(){
+  chips('f-city',['Todas','Madri','Valência','Barcelona'],fCity,v=>fCity=v);
+  chips('f-type',['Todos','Meus lugares','Arquitetura','Corrida','Bate-volta','Comida','Só leves'],fType,v=>fType=v);
+  const typeKey=Object.keys(tMap).find(k=>tMap[k]===fType);
+  const mineCards=mine.map((m,i)=>({n:m.n,c:m.c,d:m.note||'',link:m.link,mine:true,idx:i,done:!!m.done,t:['meu'],e:null}));
+  const all=mineCards.concat(P);
+  shown=all.filter(p=>(fCity==='Todas'||p.c===fCity)&&(fType==='Todos'||(fType==='Meus lugares'?p.mine:fType==='Só leves'?p.e==='L':p.t.includes(typeKey))));
+  document.getElementById('passeios-list').innerHTML=shown.length?shown.map((p,k)=>`
+  <div class="card ${p.done?'done':''}">
+    <div class="city ${p.c==='Madri'?'c-mad':p.c==='Valência'?'c-val':p.c==='Barcelona'?'c-bcn':'c-fly'}">${esc(p.c)}</div>
+    <h3>${esc(p.n)}</h3>
+    <div>${p.mine?'<span class="badge b-tag">⭐ Meu lugar</span>':`<span class="badge ${eMap[p.e][1]}">${eMap[p.e][0]}</span>`}${p.mine?'':p.t.map(t=>`<span class="badge b-tag">${tMap[t]}</span>`).join('')}</div>
+    ${p.d?`<p style="margin:6px 0 0">${esc(p.d)}</p>`:''}
+    <div class="row">
+      <a class="btn" target="_blank" rel="noopener" href="${esc(urlOf(p))}">📍 Mapa</a>
+      <a class="btn green" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(shareText(p))}">💬 WhatsApp</a>
+      <button class="btn grey" data-act="copy" data-k="${k}">📋 Copiar</button>
+      ${p.mine?`<button class="btn alt" data-act="done" data-k="${k}">${p.done?'↩ Desmarcar':'✔ Já fui'}</button><button class="btn grey" data-act="del" data-k="${k}">🗑 Apagar</button>`:''}
+    </div>
+    <div id="cb-${k}"></div>
+  </div>`).join(''):'<p>Nada neste filtro.</p>';
+}
+document.getElementById('passeios-list').addEventListener('click',async e=>{
+  const b=e.target.closest('button[data-act]');if(!b)return;
+  const p=shown[+b.dataset.k];if(!p)return;
+  if(b.dataset.act==='copy'){
+    const txt=shareText(p);
+    try{await navigator.clipboard.writeText(txt);const o=b.textContent;b.textContent='✅ Copiado!';setTimeout(()=>b.textContent=o,1800)}
+    catch(err){document.getElementById('cb-'+b.dataset.k).innerHTML='<p class="muted" style="margin:8px 0 0">Não deu para copiar sozinho. Segure o texto abaixo e escolha Copiar:</p><textarea class="copybox" readonly>'+esc(txt)+'</textarea>'}
+  }else if(b.dataset.act==='done'){mine[p.idx].done=!mine[p.idx].done;saveMine();render()}
+  else if(b.dataset.act==='del'){
+    if(b.dataset.sure){mine.splice(p.idx,1);saveMine();render()}
+    else{b.dataset.sure='1';b.textContent='Tem certeza? Toque de novo';setTimeout(()=>{if(b.isConnected){delete b.dataset.sure;b.textContent='🗑 Apagar'}},3000)}
+  }
+});
+document.getElementById('np-save').onclick=()=>{
+  const n=document.getElementById('np-name'),c=document.getElementById('np-city'),l=document.getElementById('np-link'),t=document.getElementById('np-note'),m=document.getElementById('np-msg');
+  if(!n.value.trim()){m.textContent='Escreva o nome do lugar.';return}
+  mine.unshift({n:n.value.trim(),c:c.value,link:l.value.trim(),note:t.value.trim(),done:false});
+  saveMine();n.value='';l.value='';t.value='';m.textContent='✅ Salvo! Aparece no topo da lista (filtro "Meus lugares").';
+  fCity='Todas';fType='Todos';render();
+};
+render();
+
+/* ---------- previsão automática (Open-Meteo) ---------- */
+(function(){
+  const cities=[['Madri',40.4168,-3.7038,'Europe/Madrid'],['Valência',39.4699,-0.3763,'Europe/Madrid'],['Barcelona',41.3874,2.1686,'Europe/Madrid']];
+  const ico=c=>c===0?'☀️':c<=2?'🌤️':c===3?'☁️':c<=48?'🌫️':c<=57?'🌦️':c<=67?'🌧️':c<=77?'❄️':c<=82?'🌧️':c<=86?'❄️':'⛈️';
+  const st=document.getElementById('wx-status'),tb=document.getElementById('wx-table');
+  const url=c=>`https://api.open-meteo.com/v1/forecast?latitude=${c[1]}&longitude=${c[2]}&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,weather_code&timezone=${encodeURIComponent(c[3])}&forecast_days=16`;
+  Promise.all(cities.map(c=>fetch(url(c)).then(r=>{if(!r.ok)throw 0;return r.json()}))).then(res=>{
+    const dates=res[0].daily.time;
+    const wd=['dom','seg','ter','qua','qui','sex','sáb'];
+    tb.innerHTML='<tr><th>Dia</th>'+cities.map(c=>'<th>'+c[0]+'</th>').join('')+'</tr>'+dates.map((d,i)=>{
+      const dt=new Date(d+'T12:00:00'),trip=d>='2026-12-31'&&d<='2027-01-20';
+      return `<tr${trip?' style="background:#fdf0ea"':''}><td><b>${String(dt.getDate()).padStart(2,'0')}/${String(dt.getMonth()+1).padStart(2,'0')}</b> ${wd[dt.getDay()]}${trip?' ✈️':''}</td>`+res.map(r=>{const q=r.daily;return `<td>${ico(q.weather_code[i])} ${Math.round(q.temperature_2m_min[i])}/${Math.round(q.temperature_2m_max[i])}°<br><small>${q.precipitation_probability_max[i]==null?'':'💧'+q.precipitation_probability_max[i]+'%'}</small></td>`}).join('')+'</tr>';
+    }).join('');
+    const last=dates[dates.length-1],first=dates.find(d=>d>='2026-12-31');
+    const lf=last.split('-').reverse().slice(0,2).join('/');
+    st.textContent=first?`Previsão já alcança dias da viagem. Vai até ${lf}. Consultada agora.`:`Ainda sem previsão para os dias da viagem (vai até ${lf}). Consultada agora.`;
+  }).catch(()=>{st.textContent='Não consegui carregar a previsão agora. Tente de novo em alguns minutos ou use os links da AEMET abaixo.'});
+})();
+
+/* ---------- câmbio ---------- */
+const rate=document.getElementById('rate'),eur=document.getElementById('eur'),brl=document.getElementById('brl');
+const f2=n=>isFinite(n)?(Math.round(n*100)/100).toString():'';
+const R=()=>parseFloat(String(rate.value).replace(',','.'))||0;
+eur.addEventListener('input',()=>{brl.value=eur.value===''?'':f2(parseFloat(eur.value)*R())});
+brl.addEventListener('input',()=>{eur.value=brl.value===''||!R()?'':f2(parseFloat(brl.value)/R())});
+rate.addEventListener('input',()=>{drawPrices();if(eur.value!=='')brl.value=f2(parseFloat(eur.value)*R())});
+const items=[['Café com leite',1.8],['Café da manhã (café + torrada)',4],['Menú del día (almoço com 3 pratos)',15],['Tapas / pintxos (cada)',3],['Cerveja pequena',3],['Viagem de metrô',2],['Táxi curto',12],['Ingresso Sagrada Família (a partir de)',26],['Ingresso Museu do Prado',15],['Trem Madri–Valência (típico)',30]];
+function drawPrices(){
+  const r=R();
+  document.getElementById('prices').innerHTML='<tr><th>Item</th><th>€</th><th>R$</th></tr>'+items.map(([n,v])=>`<tr><td>${n}</td><td>€ ${v.toFixed(2).replace('.',',')}</td><td>R$ ${(v*r).toFixed(2).replace('.',',')}</td></tr>`).join('');
+}
+drawPrices();
+
+/* ---------- cotação automática (Banco Central Europeu via Frankfurter) ---------- */
+(function(){
+  const msg=document.getElementById('fx-msg');
+  rate.addEventListener('input',()=>store.set('rate-mine','1'));
+  fetch('https://api.frankfurter.dev/v1/latest?base=EUR&symbols=BRL').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{
+    const v=j.rates.BRL,d=j.date.split('-').reverse().join('/');
+    const mine=store.get('rate-mine','0')==='1';
+    if(!mine){rate.value=v.toFixed(2);drawPrices();if(eur.value!=='')brl.value=f2(parseFloat(eur.value)*R())}
+    msg.innerHTML='€ 1 = <b>R$ '+v.toFixed(4).replace('.',',')+'</b> (dia '+d+')'+(mine?' <button class="chip" id="fx-use" style="min-height:36px;padding:4px 10px">Usar esta cotação</button>':'');
+    const u=document.getElementById('fx-use');
+    if(u)u.onclick=()=>{rate.value=v.toFixed(2);store.set('rate-mine','0');drawPrices();if(eur.value!=='')brl.value=f2(parseFloat(eur.value)*R());u.remove()};
+  }).catch(()=>{msg.textContent='não consegui buscar agora. Digite a cotação no campo abaixo.'});
+})();
+</script>
+
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

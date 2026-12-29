@@ -182,6 +182,44 @@ select{width:100%;font:inherit;font-size:1.1rem;padding:12px;border:2px solid va
     <p class="muted">Horário de feriado muda todo ano. Confira o site de cada lugar antes de ir.</p>
   </div>
 
+  <div class="card" id="fotos">
+    <h3>📸 Fotos da viagem (Google Fotos)</h3>
+    <p class="muted">Um álbum compartilhado, criado numa única conta. Cada pessoa entra com o e-mail que o dono adicionar.</p>
+    <label for="album-link">Link do álbum (fica salvo só neste aparelho)</label>
+    <input id="album-link" type="url" inputmode="url" style="font-size:1rem" placeholder="Cole aqui o link do álbum compartilhado">
+    <div class="row">
+      <a class="btn red" id="album-open" href="#inicio" target="_blank" rel="noopener">📸 Abrir álbum da viagem</a>
+      <a class="btn alt" href="https://photos.google.com/" target="_blank" rel="noopener">Abrir Google Fotos</a>
+    </div>
+    <details>
+      <summary>👤 Quem cria o álbum (o dono) — passo a passo</summary>
+      <ol>
+        <li>Abra o app <b>Google Fotos</b> no celular.</li>
+        <li>Toque em <b>Biblioteca</b> (embaixo) e depois em <b>Novo álbum</b>. Dê o nome, por exemplo <b>Espanha 2027</b>.</li>
+        <li>Toque no ícone de <b>compartilhar</b> do álbum e em <b>Adicionar pessoas</b>.</li>
+        <li>Digite o <b>e-mail do Google</b> de cada pessoa. Ative a opção que permite <b>colaborar (adicionar fotos)</b>. Quem só vai olhar fica sem essa opção.</li>
+        <li>Toque em <b>Enviar</b>. As pessoas recebem um aviso e o álbum aparece na aba <b>Compartilhando</b>.</li>
+        <li>Copie o <b>link do álbum</b> e cole no campo acima, em cada aparelho.</li>
+      </ol>
+    </details>
+    <details>
+      <summary>🙋 Quem recebe o convite</summary>
+      <ol>
+        <li>Abra o aviso (e-mail ou notificação) e toque em <b>Entrar no álbum</b>. Ele aparece em <b>Compartilhando</b>.</li>
+        <li>Para <b>colocar fotos</b>: abra o álbum e toque em <b>+</b>, ou, na sua galeria, selecione as fotos e toque em <b>Adicionar ao álbum</b>.</li>
+      </ol>
+    </details>
+    <details>
+      <summary>📶 Backup sem gastar dados no exterior</summary>
+      <ol>
+        <li>No Google Fotos, toque na sua <b>foto de perfil</b> e em <b>Configurações do Fotos</b> e depois em <b>Backup</b>.</li>
+        <li>Deixe o backup <b>ligado</b>.</li>
+        <li>Desligue <b>Usar dados móveis para backup</b>. Assim as fotos sobem só quando houver Wi-Fi (em casa, no hotel).</li>
+      </ol>
+      <p class="muted">As fotos de álbum compartilhado costumam contar no espaço de quem as adicionou. Confira no Google Fotos como fica a sua conta.</p>
+    </details>
+  </div>
+
   <div class="card">
     <h3>Meus endereços e códigos</h3>
     <p class="muted">Escreva aqui e fica salvo neste celular.</p>
@@ -660,6 +698,15 @@ document.querySelectorAll('a[data-map]').forEach(a=>{
   document.getElementById(a.dataset.map).addEventListener('input',upd);
   upd();
 });
+
+/* ---------- link do álbum de fotos (salvo só neste aparelho) ---------- */
+(function(){
+  const i=document.getElementById('album-link'),a=document.getElementById('album-open');
+  if(!i||!a)return;
+  const set=()=>{const v=i.value.trim();if(/^https?:\/\//i.test(v)){a.href=v;a.target='_blank';a.textContent='📸 Abrir álbum da viagem'}else{a.href='#fotos';a.removeAttribute('target');a.textContent='📸 Cole o link do álbum acima'}};
+  i.value=store.get('album-link','');set();
+  i.addEventListener('input',()=>{store.set('album-link',i.value.trim());set()});
+})();
 
 /* ---------- roteiro ---------- */
 const days=[

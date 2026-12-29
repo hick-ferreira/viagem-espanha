@@ -184,8 +184,8 @@ select{width:100%;font:inherit;font-size:1.1rem;padding:12px;border:2px solid va
 
   <div class="card" id="fotos">
     <h3>📸 Fotos da viagem (Google Fotos)</h3>
-    <p class="muted">Um álbum compartilhado, criado numa única conta. Cada pessoa entra com o e-mail que o dono adicionar.</p>
-    <label for="album-link">Link do álbum (fica salvo só neste aparelho)</label>
+    <p class="muted">Um álbum compartilhado, criado numa única conta. Só abre para quem foi convidado pelo e-mail. Use o Google com o e-mail convidado.</p>
+    <label for="album-link">Link do álbum (só abre para quem foi convidado)</label>
     <input id="album-link" type="url" inputmode="url" style="font-size:1rem" placeholder="Cole aqui o link do álbum compartilhado">
     <div class="row">
       <a class="btn red" id="album-open" href="#inicio" target="_blank" rel="noopener">📸 Abrir álbum da viagem</a>
@@ -704,7 +704,8 @@ document.querySelectorAll('a[data-map]').forEach(a=>{
   const i=document.getElementById('album-link'),a=document.getElementById('album-open');
   if(!i||!a)return;
   const set=()=>{const v=i.value.trim();if(/^https?:\/\//i.test(v)){a.href=v;a.target='_blank';a.textContent='📸 Abrir álbum da viagem'}else{a.href='#fotos';a.removeAttribute('target');a.textContent='📸 Cole o link do álbum acima'}};
-  i.value=store.get('album-link','');set();
+  const DEF='https://photos.google.com/share/AF1QipPrV8Vu3PfiIHEBvlWFxqNu-XfZeVLxSN5eL2eSCDsUu0ZymkPTb6u7swKhGypJ7Q';
+  i.value=store.get('album-link',DEF);set();
   i.addEventListener('input',()=>{store.set('album-link',i.value.trim());set()});
 })();
 

@@ -78,7 +78,7 @@ select{width:100%;font:inherit;font-size:1.1rem;padding:12px;border:2px solid va
 <body>
 
 <header>
-  <h1>🇪🇸 Viagem Espanha<br><small style="font-weight:500;opacity:.9">31 dez 2026 → 20 jan 2027</small></h1>
+  <h1>🇪🇸 Viagem Espanha<br><small style="font-weight:500;opacity:.9">30 dez 2026 → jan 2027</small></h1>
   <button id="fsbtn" aria-label="Mudar tamanho da letra">A+</button>
 </header>
 
@@ -89,14 +89,58 @@ select{width:100%;font:inherit;font-size:1.1rem;padding:12px;border:2px solid va
   <div class="card hero">
     <div id="cd-label" style="font-weight:700">Faltam</div>
     <div class="big" id="cd-num">—</div>
-    <div id="cd-sub" style="margin-top:6px">dias para o embarque (31/12, saída de São Paulo)</div>
+    <div id="cd-sub" style="margin-top:6px">dias para o embarque (30/12, saída de Pelotas)</div>
+  </div>
+
+
+  <div class="card" style="border:3px solid var(--accent)">
+    <h3>✈️ Seus voos</h3>
+    <div class="day" style="margin-bottom:10px">
+      <div class="d"><b>30</b><small>dez · qua</small></div>
+      <div class="c"><div class="city c-fly">Pelotas → São Paulo</div>
+        <p style="margin:0"><b>Pelotas (PET) → Guarulhos (GRU)</b><br>
+        Embarque: <b>17:25</b><br>Saída: <b>18:15</b><br>Chegada: <b>20:25</b><br>
+        Depois: ir para o <b>Hotel Ibis perto do aeroporto</b> (veja abaixo).</p></div>
+    </div>
+    <div class="day" style="margin-bottom:10px">
+      <div class="d"><b>31</b><small>dez · qui</small></div>
+      <div class="c"><div class="city c-fly">São Paulo → Madri</div>
+        <p style="margin:0"><b>Guarulhos (GRU) → Madri (MAD)</b><br>
+        <span class="badge b-mid">Horário a confirmar</span> (voo internacional)<br>
+        Chegada em Madri: <b>sexta 01/01</b>.</p></div>
+    </div>
+    <div class="day" style="margin-bottom:10px">
+      <div class="d"><b>?</b><small>jan</small></div>
+      <div class="c"><div class="city c-fly">Barcelona → São Paulo</div>
+        <p style="margin:0"><b>Barcelona (BCN) → Guarulhos (GRU)</b><br>
+        <span class="badge b-mid">Data e horário a confirmar</span> (voo internacional)</p></div>
+    </div>
+    <div class="day">
+      <div class="d"><b>22</b><small>jan · sex</small></div>
+      <div class="c"><div class="city c-fly">São Paulo → Pelotas</div>
+        <p style="margin:0"><b>Guarulhos (GRU) → Pelotas (PET)</b><br>
+        Saída: <b>15:30</b><br>Chegada: <b>17:35</b></p></div>
+    </div>
+    <p class="muted" style="margin:10px 0 0">Horários dos voos nacionais em horário de Brasília.</p>
+  </div>
+
+  <div class="card">
+    <h3>🏨 Hotel em Guarulhos (noite de 30/12)</h3>
+    <p>Hotel Ibis perto do aeroporto. A rede tem dois hotéis na região, então <b>confirme na sua reserva qual é o seu</b>:</p>
+    <p><b>ibis budget Guarulhos Aeroporto</b> (o mais perto, com transporte do hotel ao aeroporto, segundo o site da rede)<br>
+    Avenida Lauro de Gusmão Silveira, 1125, Jardim São Geraldo, CEP 07140-010<br>
+    <a href="https://www.google.com/maps/search/?api=1&query=ibis+budget+Guarulhos+Aeroporto+Avenida+Lauro+de+Gusm%C3%A3o+Silveira+1125" target="_blank" rel="noopener">Abrir no mapa</a></p>
+    <p><b>ibis Guarulhos Aeroporto</b> (no centro de Guarulhos, uns 12 min de carro do aeroporto)<br>
+    Rua General Osório, 19, Centro, CEP 07024-000<br>
+    <a href="https://www.google.com/maps/search/?api=1&query=ibis+Guarulhos+Aeroporto+Rua+General+Os%C3%B3rio+19" target="_blank" rel="noopener">Abrir no mapa</a></p>
+    <p class="muted">Pergunte ao hotel se o transporte até o aeroporto funciona no horário do seu voo internacional.</p>
   </div>
 
   <div class="card">
     <h3>Resumo da viagem</h3>
     <p><b>Quem vai:</b> 3 pessoas.</p>
-    <p><b>Voo de ida:</b> São Paulo (GRU) → Madri. Sai 31/12, chega 01/01.<br>
-       <b>Voo de volta:</b> Barcelona → São Paulo, em 20/01.</p>
+    <p><b>Ida:</b> Pelotas → São Paulo em 30/12, hotel em Guarulhos, depois São Paulo → Madri em 31/12.<br>
+       <b>Volta:</b> Barcelona → São Paulo (data a confirmar) e São Paulo → Pelotas em 22/01.</p>
     <p><b>Onde dormir:</b></p>
     <ul>
       <li>🏠 Madri — casa da Priscila</li>
@@ -112,7 +156,7 @@ select{width:100%;font:inherit;font-size:1.1rem;padding:12px;border:2px solid va
     <label class="check"><input type="checkbox" data-k="c2"><span><b>Trens:</b> comprar Madri→Valência e Valência→Barcelona (quanto antes, mais barato). Veja a aba Transporte.</span></label>
     <label class="check"><input type="checkbox" data-k="c3"><span><b>Ingressos de Barcelona:</b> Sagrada Família, Casa Batlló, Park Güell e Casa Milà esgotam. Comprar com antecedência.</span></label>
     <label class="check"><input type="checkbox" data-k="c4"><span><b>ETIAS / entrada na Europa:</b> confira no site oficial se já é exigido para brasileiros na data da viagem. <a href="https://travel-europe.europa.eu/etias_en" target="_blank" rel="noopener">Site oficial</a></span></label>
-    <label class="check"><input type="checkbox" data-k="c5"><span><b>Passaportes:</b> validade mínima de 3 meses depois da saída da Europa (20/01) — confira os 3.</span></label>
+    <label class="check"><input type="checkbox" data-k="c5"><span><b>Passaportes:</b> validade mínima de 3 meses depois da saída da Europa — confira os 3.</span></label>
     <label class="check"><input type="checkbox" data-k="c6"><span><b>Seguro viagem:</b> contratar para os 3 (cobre saúde e remédios).</span></label>
     <label class="check"><input type="checkbox" data-k="c7"><span><b>Celular:</b> chip/eSIM com dados para a Espanha e avisar o banco.</span></label>
     <label class="check"><input type="checkbox" data-k="c8"><span><b>Cartão Wise:</b> ativar e colocar saldo em euros (veja aba Clima e €).</span></label>
@@ -145,7 +189,7 @@ select{width:100%;font:inherit;font-size:1.1rem;padding:12px;border:2px solid va
     <textarea id="n-bcn" data-note placeholder="Nome, endereço, código da reserva…"></textarea>
     <a class="btn alt" data-map="n-bcn" target="_blank" rel="noopener" href="#inicio" style="margin-top:8px">📍 Abrir no mapa</a>
     <label for="n-voo">Voos (códigos de reserva, horários)</label>
-    <textarea id="n-voo" data-note placeholder="Ida 31/12 GRU→MAD… Volta 20/01 BCN→GRU…"></textarea>
+    <textarea id="n-voo" data-note placeholder="Códigos de reserva dos voos…"></textarea>
   </div>
 
   <div class="card" style="background:#fff0f0;border-color:#f0b9b9">
@@ -333,11 +377,12 @@ select{width:100%;font:inherit;font-size:1.1rem;padding:12px;border:2px solid va
 
   <div class="card">
     <h3>✈️ Os voos</h3>
-    <p><b>Ida:</b> quinta-feira 31/12 — São Paulo (GRU) → Madri. Chega na sexta 01/01 (a Espanha está 4h à frente).<br>
-    <b>Volta:</b> quarta-feira 20/01 — Barcelona → São Paulo.</p>
+    <p><b>Ida:</b> quarta 30/12, Pelotas → Guarulhos (embarque 17:25, saída 18:15, chegada 20:25). Noite no hotel Ibis. Quinta 31/12, Guarulhos → Madri, chegando na sexta 01/01 (a Espanha está 4h à frente).<br>
+    <b>Volta:</b> Barcelona → Guarulhos (data a confirmar) e sexta 22/01, Guarulhos → Pelotas (saída 15:30, chegada 17:35).</p>
+    <p class="muted"><a href="#inicio">Veja o quadro completo dos voos em Início</a>.</p>
     <p class="muted">Anote horários e códigos de reserva em <a href="#inicio">Início → Meus endereços e códigos</a>. Confirme o horário com a companhia 48h antes.</p>
     <ul>
-      <li>Chegar ao aeroporto <b>3 horas antes</b> (voo internacional). Em 31/12 o aeroporto costuma estar cheio.</li>
+      <li>Chegar ao aeroporto <b>3 horas antes</b> (voo internacional). Em 31/12 o aeroporto costuma estar cheio, então saia do hotel com folga.</li>
       <li>Fazer o <b>check-in online</b> assim que abrir (geralmente 24–48h antes) e escolher assentos juntos. Se alguém precisar levantar mais, peça corredor.</li>
       <li>Se alguém precisar de ajuda, peça <b>assistência especial (cadeira de rodas / acompanhamento)</b> à companhia com antecedência. É grátis.</li>
       <li>No voo longo: água, caminhar a cada 2h, meia de compressão e roupa de camadas (o avião é frio).</li>
@@ -347,7 +392,7 @@ select{width:100%;font:inherit;font-size:1.1rem;padding:12px;border:2px solid va
 
   <div class="card">
     <h3>📄 Documentos (levar na mão, nunca na mala despachada)</h3>
-    <label class="check"><input type="checkbox" data-k="d1"><span><b>Passaporte</b> dos 3 (válido por mais de 3 meses depois de 20/01)</span></label>
+    <label class="check"><input type="checkbox" data-k="d1"><span><b>Passaporte</b> dos 3 (válido por mais de 3 meses depois da volta)</span></label>
     <label class="check"><input type="checkbox" data-k="d2"><span><b>Passagem de volta</b> impressa ou salva no celular (a imigração pode pedir)</span></label>
     <label class="check"><input type="checkbox" data-k="d3"><span><b>Endereço onde vão ficar</b> em Madri, Valência e Barcelona, escrito. Salvar também a reserva de Barcelona.</span></label>
     <label class="check"><input type="checkbox" data-k="d4"><span><b>Seguro viagem</b> (apólice em PDF e telefone de emergência)</span></label>
@@ -576,12 +621,12 @@ addEventListener('hashchange',route);route();
 
 /* ---------- contagem regressiva ---------- */
 (function(){
-  const start=new Date(2026,11,31),end=new Date(2027,0,20),now=new Date();
+  const start=new Date(2026,11,30),end=new Date(2027,0,22),now=new Date();
   const t0=new Date(now.getFullYear(),now.getMonth(),now.getDate());
   const d=Math.round((start-t0)/864e5);
   const L=document.getElementById('cd-label'),N=document.getElementById('cd-num'),S=document.getElementById('cd-sub');
-  if(d>0){N.textContent=d;S.textContent=d===1?'dia para o embarque (31/12, saída de São Paulo)':'dias para o embarque (31/12, saída de São Paulo)'}
-  else if(t0<=end){const n=Math.round((t0-start)/864e5)+1;L.textContent='Hoje é o';N.textContent='Dia '+n;S.textContent='da viagem (termina em 20/01)'}
+  if(d>0){N.textContent=d;S.textContent=d===1?'dia para o embarque (30/12, saída de Pelotas)':'dias para o embarque (30/12, saída de Pelotas)'}
+  else if(t0<=end){const n=Math.round((t0-start)/864e5)+1;L.textContent='Hoje é o';N.textContent='Dia '+n;S.textContent='da viagem (termina em 22/01)'}
   else{L.textContent='';N.textContent='Viagem concluída';S.textContent=''}
 })();
 
@@ -611,7 +656,8 @@ document.querySelectorAll('a[data-map]').forEach(a=>{
 
 /* ---------- roteiro ---------- */
 const days=[
- {d:'31',m:'dez',city:'fly',cl:'c-fly',cn:'Voo',t:'Embarque em São Paulo',easy:'Chegar ao aeroporto 3h antes. Roupa confortável e casaco na mala de cabine.',extra:'Baixar mapas offline de Madri, Valência e Barcelona no celular.'},
+ {d:'30',m:'dez',city:'fly',cl:'c-fly',cn:'Voo',t:'Pelotas → São Paulo → hotel',easy:'Voo Pelotas–Guarulhos (embarque 17:25, saída 18:15, chegada 20:25). Ir para o hotel Ibis perto do aeroporto e descansar.',extra:'Separar a roupa de frio para vestir no dia seguinte.'},
+ {d:'31',m:'dez',city:'fly',cl:'c-fly',cn:'Voo',t:'São Paulo → Madri',easy:'Sair do hotel com folga para o aeroporto de Guarulhos. Chegar 3h antes do voo internacional (horário a confirmar).',extra:'Baixar mapas offline de Madri, Valência e Barcelona no celular.'},
  {d:'1',m:'jan',city:'mad',cl:'c-mad',cn:'Madri',t:'Chegada e já passear pelo centro',easy:'Largar as malas e sair para caminhar 3 a 4 horas: Puerta del Sol, Plaza Mayor, Mercado de San Miguel, chocolate com churros. Jantar em casa e dormir cedo. Ficar na rua ajuda a vencer o jet lag. Feriado: confira o que abre.',extra:'Palácio Real e Catedral da Almudena (por fora, se estiver fechado).'},
  {d:'2',m:'jan',city:'mad',cl:'c-mad',cn:'Madri',t:'Retiro e museus',easy:'Corrida de manhã no Retiro (ajuda no jet lag). Palácio de Cristal. Depois Museu do Prado ou Reina Sofía.',extra:'Sem museu, dá para ver Estação de Atocha e CaixaForum no mesmo dia, tudo perto (Barrio de las Letras).'},
  {d:'3',m:'jan',city:'mad',cl:'c-mad',cn:'Madri',t:'Arquitetura moderna (metrô)',easy:'Torres Blancas, Gimnasio Maravillas e Torres KIO. Exige metrô de um lado a outro, com paradas para comer. Dia inteiro.',extra:'Estação de Atocha e CaixaForum, se não deu no dia anterior.'},
@@ -631,7 +677,7 @@ const days=[
  {d:'17',m:'jan',city:'bcn',cl:'c-bcn',cn:'Barcelona',t:'Park Güell e Montjuïc',easy:'Park Güell (ingresso marcado, tem subida). Pavilhão Mies van der Rohe, a poucos minutos do hostal, em Montjuïc.',extra:'Corrida na Carretera de les Aigües, vista incrível.'},
  {d:'18',m:'jan',city:'bcn',cl:'c-bcn',cn:'Barcelona',t:'Bate-volta: Girona ou Sitges',easy:'Sitges: praia e vilarejo, trem 35 min. Girona: trem rápido 40 min, cidade medieval.',extra:'Figueres (Museu Dalí) ou Montserrat. Se quiser esticar: dormir 1 noite em Girona (avise o hostal antes).'},
  {d:'19',m:'jan',city:'bcn',cl:'c-bcn',cn:'Barcelona',t:'Arquitetura contemporânea e compras',easy:'Torre Glòries (Nouvel), MACBA, Mercat de Santa Caterina. Arrumar as malas.',extra:'Corrida na Barceloneta e Parc de la Ciutadella.'},
- {d:'20',m:'jan',city:'fly',cl:'c-fly',cn:'Volta',t:'Voo Barcelona → São Paulo',easy:'Sair para o aeroporto com folga. Chegar 3h antes.',extra:''}
+ {d:'20',m:'jan',city:'fly',cl:'c-fly',cn:'Volta',t:'Voo Barcelona → São Paulo (data a confirmar)',easy:'Sair para o aeroporto com folga e chegar 3h antes. Confirme a data do voo internacional: a volta para Pelotas é em 22/01.',extra:''}
 ];
 document.getElementById('roteiro-list').innerHTML=days.map(x=>`
 <div class="card day">
